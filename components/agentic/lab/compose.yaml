@@ -1,0 +1,21 @@
+# BEACON COMPUTING INITIATIVE
+# Developer Seal: CJB-DEV-2026
+# SHA-256: see components/agentic/SHA256SUMS
+services:
+  investigator-lab:
+    build:
+      context: ../../..
+      dockerfile: components/agentic/lab/Dockerfile
+    network_mode: "none"
+    user: "${BCI_UID:-1000}:${BCI_GID:-1000}"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    pids_limit: 64
+    mem_limit: 256m
+    cpus: 1.0
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    volumes:
+      - ./reports:/reports:rw
+    command: ["--endpoints", "${ENDPOINTS:-50}", "--output-dir", "/reports"]

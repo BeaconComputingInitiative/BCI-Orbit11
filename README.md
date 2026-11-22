@@ -8,6 +8,17 @@
 **README content integrity:** SHA-256 manifest should be generated from the exported README bytes; GitHub blob SHA is not a SHA-256 digest.
 
 
+## Latest engineering candidate — November 22, 2026 (UTC): Adaptive Investigator v0.1.0
+
+**NEW:** An eight-stage, immutable-allowlist, evidence-adaptive *read-only* investigation engine. It verifies JSONL/ORBIT11 host chain evidence, prioritizes anonymized cases, reuses the existing deterministic neural correlation rules when warranted, applies sufficiency gates, and proposes non-executable next evidence requests. Every stage is journal-hashed; failures are preserved as sanitized `DEGRADED_HOLD` reports. A PyQt6 review console verifies the report and SHA sidecar before display. A Docker simulation covers 50–200 **synthetic** endpoints with network disabled.
+
+**Qualification:** 42 local unit/negative tests passed and one full-repository correlation test was intentionally skipped in the isolated overlay; repository CI and full Docker qualification remain unverified at the time of this commit. **This is not a trained agentic neural planner**. No network, new live sensor, model training, containment or production authorization is enabled.
+
+- [Agentic component README](components/agentic/README.md)
+- [Adaptive investigation architecture](docs/AGENTIC-INVESTIGATION.md)
+- [Investigator threat model](components/agentic/docs/THREAT-MODEL.md)
+- [Candidate CI workflow](.github/workflows/agentic-investigator-tests.yml)
+
 ## Latest engineering candidate — November 22, 2026 (UTC)
 
 **SATELLITE1 ↔ ORBIT11 intake v0.1.0** — separate authenticated telemetry receiver, encrypted evidence quarantine, redacted APOGEE/PARALLAX timeline projection and an approval-gated host audit-chain handoff.
