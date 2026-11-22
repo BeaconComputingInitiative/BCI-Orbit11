@@ -4,6 +4,13 @@
 **BEACON COMPUTING INITIATIVE** | **Developer Seal: CJB-DEV-2026**  
 **ORBIT11 / BCI Orbital Cyber Defense AI** | **Status: Documentation ledger**
 
+## 2026-11-22 — SATELLITE1 intake candidate (engineering; operational HOLD)
+
+- Added separate encrypted telemetry receiver, redacted APOGEE/PARALLAX review projection and opt-in host event-chain bridge.
+- Added synthetic tamper, replay, authentication, privacy, idempotency tests, CI workflow and operator documentation.
+- Refreshed README, Developer's Log and SHA-256 manifest; historical SOURCE-SHA256SUMS remains untouched.
+- No automatic training, containment, production activation, private telemetry or signing secrets.
+
 ## Unreleased - 2026-11-13
 
 ### Documentation

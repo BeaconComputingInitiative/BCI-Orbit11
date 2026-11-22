@@ -149,6 +149,15 @@ Next authorized step:
 - **Operational concern:** Use the separate operator incident playbook. Git history edits do not recover a running sensor or firewall.
 - **Training-data cleanup:** Purge eligible transient copies only after verified training, retention approval and legal-hold checks. Original forensic evidence must remain protected.
 
+## 2026-11-22 UTC — SATELLITE1 intake and evidence-review bridge (candidate)
+
+- **Sources:** Published SATELLITE1 Android UploadWorker.kt, EvidenceStore.kt and candidate intake receiver. Prior private phone export was checked offline for wire-format compatibility (16 events); it is NOT in GitHub.
+- **Built:** New isolated ORBIT11 receiver (TLS/bearer/batch-and-record SHA-256/encrypted SQLite/durable acknowledgments), redacted APOGEE/PARALLAX timeline projection, explicit review-gated and idempotent host audit-chain append.
+- **Actual local checks:** 10 receiver, 6 projection and 4 bridge tests (20 total). The bridge tests used an isolated Store-interface stand-in rather than the real ORBIT11 host module. A GitHub CI workflow is included for testing against the repository's actual Store.
+- **Boundaries:** Synthetic/loopback testing only, no new live Android network delivery, service installation, model training or containment. Suspicious radio-cell assessments are unconfirmed hypotheses.
+- **Decision:** Engineering candidate; LIVE INTEGRATION HOLD, TRAINING HOLD, PRODUCTION HOLD. Rollback source changes by reverting this single commit; private quarantine state remains separate.
+- **Next:** Confirm GitHub Actions results, qualify private TLS endpoint, perform one authorized test receipt, and examine host chain before any live integration.
+
 ## Repository development history
 
 | UTC date | Activity | Recorded state |

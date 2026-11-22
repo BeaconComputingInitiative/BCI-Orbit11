@@ -8,6 +8,18 @@
 **README content integrity:** SHA-256 manifest should be generated from the exported README bytes; GitHub blob SHA is not a SHA-256 digest.
 
 
+## Latest engineering candidate — November 22, 2026 (UTC)
+
+**SATELLITE1 ↔ ORBIT11 intake v0.1.0** — separate authenticated telemetry receiver, encrypted evidence quarantine, redacted APOGEE/PARALLAX timeline projection and an approval-gated host audit-chain handoff.
+
+**Qualification:** 20 local tests passed; four bridge tests used a local Store-interface stand-in. Real GitHub host-store CI, Android-to-server HTTPS, training admission and production containment remain **HOLD**.
+
+- [SATELLITE1 ingestion architecture and qualification](docs/SATELLITE1-INGESTION.md)
+- [Receiver installation and review-only bridge](components/satellite1-intake/README.md)
+- [SATELLITE1 candidate receiver tests](components/satellite1-intake/tests/test_receiver.py)
+
+No raw personal phone telemetry, signing keys, enrollment tokens, private checkpoints or approved runtime changes were committed.
+
 ## Latest research update — November 17, 2026
 
 **Status:** **RESEARCH_ONLY · Operational qualification HOLD · PRODUCTION HOLD**  
