@@ -158,6 +158,15 @@ Next authorized step:
 - **Decision:** Engineering candidate; LIVE INTEGRATION HOLD, TRAINING HOLD, PRODUCTION HOLD. Rollback source changes by reverting this single commit; private quarantine state remains separate.
 - **Next:** Confirm GitHub Actions results, qualify private TLS endpoint, perform one authorized test receipt, and examine host chain before any live integration.
 
+## 2026-11-22 UTC — Adaptive Investigator v0.1.0 (engineering candidate)
+
+1. **Review legacy interfaces:** Inspected ORBIT11 host Store read-only chain and existing `bci_neural.reason` deterministic correlation; did not enable model inference or service changes.
+2. **Implement bounded adaptive planning:** Added eight immutable allowlisted stages, host-scoped triage, evidence-conditional correlation, sufficiency and follow-up selection; no arbitrary tool invocation.
+3. **Harden failure behavior:** Reject malformed/duplicate/oversized inputs and bad digests; open source with no-follow; read host hash chain without updates; record sanitized DEGRADED_HOLD, missing-evidence abstention and step/time budget exhaustion; write exclusive private report with independent SHA-256.
+4. **Test and publish candidate:** Local 42 tests passed; one actual installed-repository correlation test intentionally skipped in the standalone overlay. Added 50–200 endpoint offline lab, no-network Docker runtime, GUI report verification, SHA manifests and GitHub Actions workflow. GitHub CI result and full endpoint challenge must be recorded after publication, not assumed PASS.
+
+**Disposition:** engineering candidate; learned autonomous investigation, production deployment, network access, training and containment **HOLD**. Source-only rollback: revert feature commit; private operational state unchanged.
+
 ## Repository development history
 
 | UTC date | Activity | Recorded state |

@@ -4,6 +4,13 @@
 **BEACON COMPUTING INITIATIVE** | **Developer Seal: CJB-DEV-2026**  
 **ORBIT11 / BCI Orbital Cyber Defense AI** | **Status: Documentation ledger**
 
+## 2026-11-22 — ORBIT11 Adaptive Investigator v0.1.0 (candidate)
+
+- Added read-only, eight-stage evidence-adaptive planning and case triage with immutable tool allowlist.
+- Added SHA-256 pinned JSONL / SQLite event-chain inputs, provenance redaction, safe fail-closed partial reports and exclusive report manifests.
+- Added Qt report-verification viewer, synthetic 50–200 endpoint lab with no-network Docker runtime, and negative/host-failure tests.
+- Documented deterministic heuristic limitations; neural autonomous planning and all response/production actions remain HOLD.
+
 ## 2026-11-22 — SATELLITE1 intake candidate (engineering; operational HOLD)
 
 - Added separate encrypted telemetry receiver, redacted APOGEE/PARALLAX review projection and opt-in host event-chain bridge.
