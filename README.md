@@ -8,6 +8,47 @@
 **README content integrity:** SHA-256 manifest should be generated from the exported README bytes; GitHub blob SHA is not a SHA-256 digest.
 
 
+## Milestone 01 — November 23, 2026: Native Continuous Learning Candidate
+
+**Latest completed work — first:** Published the ORBIT11 native continuous-learning implementation on the development branch and opened [draft PR #5](https://github.com/BeaconComputingInitiative/BCI-Orbit11/pull/5); updated this README to put the newest milestone above older project history and synchronized its SHA-256 entries in `SOURCE-SHA256SUMS` and `SHA256SUMS`. Implementation baseline: [`b5efac2e781c08a3618f344a8d4352be7081ae47`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/commit/b5efac2e781c08a3618f344a8d4352be7081ae47). Follow-up documentation and integrity work remains on the **same draft branch**, not `main`.
+
+**Milestone category:** `NATIVE_CONTINUOUS_LEARNING_RESEARCH_CANDIDATE`  
+**Engineering qualification:** `ENGINEERING_HOLD` · **Production:** `HOLD`  
+**Developer Seal:** `CJB-DEV-2026` · **Runtime Codex dependency:** none
+
+**Achievement:** The existing CPU-native 12→8→3→8→12 autoencoder now has a published development implementation for hash-pinned checkpoint continuation, bounded replay, policy-based telemetry admission, independent candidate evaluation, shadow-only approval and exact-parent rollback. On controlled *synthetic* curricula, four three-checkpoint chains (12 candidates) passed reported holdout/regression gates; the repository runner passed 116 tests, including 36 neural tests, and the investigator suite passed 43. These results are **operator/Codex-reported**, not independent production qualification.
+
+**Qualification boundary:** Original 50–200-endpoint investigation fixtures produced **zero eligible native training windows**; the fresh Docker matrix was **NOT_RUN** due to socket permission denial. Synthetic reconstruction error improvements do **not** establish better attack detection or real-world generalization. Live monitoring, automatic containment, and production model promotion were not enabled.
+
+**Traceability:** [Continuous-learning runbook](components/neural/docs/CONTINUOUS.md) · [qualification report](reports/CONTINUOUS-LEARNING.md) · [engineering blockers, issue #4](https://github.com/BeaconComputingInitiative/BCI-Orbit11/issues/4). Original local evidence, datasets and private checkpoints were not uploaded by this documentation update.
+
+### Milestone engineering detail
+
+
+
+**Status:** `ENGINEERING_HOLD` · **Production:** `HOLD` · **Runtime Codex/hosted-LLM dependency:** none.  
+**Development source:** [`feature/orbit11-native-continuous-learning`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/tree/feature/orbit11-native-continuous-learning), initially published at commit [`b5efac2`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/commit/b5efac2e781c08a3618f344a8d4352be7081ae47). Review in [draft PR #5](https://github.com/BeaconComputingInitiative/BCI-Orbit11/pull/5); qualification blockers tracked in [issue #4](https://github.com/BeaconComputingInitiative/BCI-Orbit11/issues/4). **This development work is not merged into `main`.**
+
+The experimental **native 12 → 8 → 3 → 8 → 12 autoencoder** now has SHA-256-pinned checkpoint continuation, bounded replay of eligible older observations, policy-based telemetry admission, independent evidence review of benign-training eligibility, candidate holdout/regression gates, and approval-gated **shadow-only** promotion and exact-parent rollback. A scheduling unit is provided but **not enabled**. Training and inference operate through ORBIT11's own Python components; Codex is used only to develop and test source code.
+
+### Development qualification (operator/Codex-reported; not independently rerun by this README edit)
+
+| Check | Result | Interpretation |
+|---|---|---|
+| Repository test runner | **116 PASS**, including **36 neural** tests | Development branch validation reported; not production certification |
+| Adaptive investigator suite | **43 PASS**; seven offline synthetic lab scenarios | Review-only behavior |
+| Native learning chains | Four synthetic curricula, **12 candidates** (initial plus two continuations per curriculum) | Verified parent lineage, replay, holdout and regression gates |
+| Fixed evaluation | **32 holdout + 32 older regression windows per curriculum** | Reconstruction MSE improvements reported; no verified incident cohort |
+| Registry safety | Hash-pinned shadow approvals, parent restoration, rollback and negative regression tests | No production pointer moved |
+| Original Docker lab artifacts | **59 / 109 / 159 / 209 events** from **50 / 100 / 150 / 200 simulated endpoints** | Integrity-checked investigation events, but **zero eligible native feature windows** |
+| Fresh Docker qualification | **NOT_RUN** | Docker socket access denied; scoped Dockerfile/runtime verification still pending |
+
+The qualification report recorded lower reconstruction MSE on synthetic holdout and regression sets, **not** higher real-world intrusion-detection precision, recall or attribution confidence. The four static investigation-event fixtures cannot be treated as training-ready time series. Data collection authorization does **not** certify a sample as benign; uncertain, suspicious, unauthenticated and incompatible-context examples remain outside the benign baseline unless separately qualified.
+
+**Outstanding gates:** complete Docker execution with authorized access; provenance-preserving conversion to timestamped 12-feature windows with explicit unknown-value/coverage semantics; isolated scheduler qualification; authenticated endpoint and reviewer identities; independent audit custody and representative incident evaluation; rotated holdouts, retention/legal-hold and migration validation. Production model promotion, automatic containment and live monitoring changes remain **disabled/not authorized**.
+
+**Documentation:** [continuous-learning runbook](components/neural/docs/CONTINUOUS.md) · [development qualification report](reports/CONTINUOUS-LEARNING.md). Source manifests on the development branch were reconciled at implementation publication; this documentation revision refreshes the README and dependent root-manifest hashes. No private telemetry, checkpoints or training datasets are introduced here.
+
 ## Latest engineering candidate — November 22, 2026 (UTC): Adaptive Investigator v0.1.0
 
 **NEW:** An eight-stage, immutable-allowlist, evidence-adaptive *read-only* investigation engine. It verifies JSONL/ORBIT11 host chain evidence, prioritizes anonymized cases, reuses the existing deterministic neural correlation rules when warranted, applies sufficiency gates, and proposes non-executable next evidence requests. Every stage is journal-hashed; failures are preserved as sanitized `DEGRADED_HOLD` reports. A PyQt6 review console verifies the report and SHA sidecar before display. A Docker simulation covers 50–200 **synthetic** endpoints with network disabled.
@@ -368,3 +409,7 @@ installer does not require source hash verification for launch.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for tests, change boundaries and review
 expectations. No new open-source license is assigned by this repository import;
 redistribution and licensing terms remain for the owner to decide.
+
+### Neural continuous learning
+
+See the [ORBIT11 continuous learning runbook](components/neural/docs/CONTINUOUS.md) for the local enterprise research pipeline and synthetic demonstration. The current production HOLD applies.

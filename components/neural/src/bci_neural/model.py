@@ -7,8 +7,9 @@ import copy
 import math
 import random
 import statistics
-from .common import FEATURES, MODEL_SCHEMA, HEADER, SEAL, parse_time, validate_window
+from .common import digest, canonical, FEATURES, MODEL_SCHEMA, HEADER, SEAL, parse_time, validate_window
 
+PREPROCESS = "log1p+train_zscore_clip8"
 SIZES = (len(FEATURES),8,3,8,len(FEATURES))
 
 
@@ -162,3 +163,45 @@ def score(model,observation):
                                 for i in ordered[:4]],
             'trust':observation['trust'],
             'interpretation':'Statistical deviation only; independent evidence required for threat inference.'}
+
+
+def continue_training(initial_model, parent_sha256, context, training, *, seed=440,
+                      epochs=12, learning_rate=0.002):
+    """Continue the pinned native checkpoint and retain its calibration."""
+    if digest(canonical(initial_model).encode()) != parent_sha256:
+        raise ValueError('predecessor SHA-256 mismatch')
+    validate_model(initial_model)
+    if initial_model['context'] != context or initial_model.get('preprocess') != PREPROCESS:
+        raise ValueError('incompatible predecessor context or preprocessing')
+    if not 1 <= epochs <= 30 or not 0 < learning_rate <= 0.01 or not 1 <= len(training) <= 512:
+        raise ValueError('incremental training bounds violated')
+    if any(row['context'] != context for row in training):
+        raise ValueError('training context mismatch')
+    candidate = copy.deepcopy(initial_model)
+    layers = candidate['layers']
+    vectors = [standardized(vector(row), candidate['means'], candidate['stds'])
+               for row in training]
+    rng = random.Random(seed)
+    for _ in range(epochs):
+        rng.shuffle(vectors)
+        for sample in vectors:
+            learn(layers, sample, learning_rate)
+    # Remove metrics inherited from the predecessor; evaluation is independent.
+    for key in ('validation_mse', 'heldout_p95_mse', 'validation_windows',
+                'calibrated_candidate_false_positive_rate'):
+        candidate.pop(key, None)
+    candidate.update(parent_sha256=parent_sha256, seed=seed, epochs_completed=epochs,
+                     train_windows=len(training))
+    validate_model(candidate)
+    return candidate
+
+
+def bounded_replay(rows, excluded, limit=128):
+    """Select reproducibly from a previously qualified, scoped history."""
+    if not 1 <= limit <= 128:
+        raise ValueError('invalid replay bound')
+    unique = {}
+    for row in rows:
+        if row['content_sha256'] not in excluded:
+            unique.setdefault(row['content_sha256'], row)
+    return [unique[key] for key in sorted(unique)[:limit]]
