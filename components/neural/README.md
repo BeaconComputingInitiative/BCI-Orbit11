@@ -133,3 +133,7 @@ For validation examples see `examples/events.jsonl`. The source tags are provide
 This v0.2.0 release **does not** include continuous online retraining, cryptographic signer authentication, a production-safe model registry, sensor-level stable process identity collection, file read/write hooks, on-host DNS capture, packet payload inspection, model-based prevention, human-equivalent reasoning, or proof of compromise. Its current live sensor captures only the subset exported by Orbital v0.1.0. It is a working experimental neural foundation, not a production-ready EDR platform.
 
 See `docs/ARCHITECTURE.md` for feature meanings and qualification gates.
+
+## Continuous learning research
+
+The [continuous learning runbook](docs/CONTINUOUS.md) covers standing policy admission, native checkpoint continuation, independent evaluation, the optional scheduler, and the shadow registry. Production remains on HOLD.

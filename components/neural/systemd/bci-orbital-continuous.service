@@ -1,0 +1,14 @@
+# BEACON COMPUTING INITIATIVE | Developer Seal: CJB-DEV-2026
+[Unit]
+Description=ORBIT11 research candidate trainer
+
+[Service]
+Type=oneshot
+Environment=PYTHONPATH=%h/.local/share/orbit11-continuous/src
+ExecStart=/usr/bin/python3 -B -m bci_neural.continuous --state %h/.local/state/orbit11-continuous/registry.sqlite --policy %h/.config/orbit11-continuous/policy.json run
+UMask=0077
+CPUQuota=50%
+MemoryMax=512M
+TimeoutStartSec=65
+NoNewPrivileges=yes
+PrivateTmp=yes

@@ -368,3 +368,7 @@ installer does not require source hash verification for launch.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for tests, change boundaries and review
 expectations. No new open-source license is assigned by this repository import;
 redistribution and licensing terms remain for the owner to decide.
+
+### Neural continuous learning
+
+See the [ORBIT11 continuous learning runbook](components/neural/docs/CONTINUOUS.md) for the local enterprise research pipeline and synthetic demonstration. The current production HOLD applies.

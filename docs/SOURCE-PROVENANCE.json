@@ -113,7 +113,8 @@
       "source_release": "BCI-Orbital-NeuralCore-v0.2.0",
       "source_relative_path": "README.md",
       "sha256": "ac32d481e54d4de18c81050e6b9a887d863ff37e56ed2731b4e8c3a13e32f75f",
-      "source_modified": false
+      "source_modified": true,
+      "current_sha256": "c78de9dfda28ff155fd01af137fda5681af0e5e84a51f3edca76244a91830c29"
     },
     {
       "path": "components/neural/docs/ARCHITECTURE.md",
@@ -183,7 +184,8 @@
       "source_release": "BCI-Orbital-NeuralCore-v0.2.0",
       "source_relative_path": "src/bci_neural/model.py",
       "sha256": "857893a3b723c0d68343bcf87d72fa3854053afdcaf8e4f22eb9e77f1c60358c",
-      "source_modified": false
+      "source_modified": true,
+      "current_sha256": "3cb5cb27c5715ce3c4f6b3dd32421f640ea9cb3e7150655b3de8b7850a3230ff"
     },
     {
       "path": "components/neural/src/bci_neural/reason.py",
