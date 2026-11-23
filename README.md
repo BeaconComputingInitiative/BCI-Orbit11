@@ -8,7 +8,23 @@
 **README content integrity:** SHA-256 manifest should be generated from the exported README bytes; GitHub blob SHA is not a SHA-256 digest.
 
 
-## Latest engineering update — November 23, 2026: Native continuous learning (draft PR #5)
+## Milestone 01 — November 23, 2026: Native Continuous Learning Candidate
+
+**Latest completed work — first:** Published the ORBIT11 native continuous-learning implementation on the development branch and opened [draft PR #5](https://github.com/BeaconComputingInitiative/BCI-Orbit11/pull/5); updated this README to put the newest milestone above older project history and synchronized its SHA-256 entries in `SOURCE-SHA256SUMS` and `SHA256SUMS`. Implementation baseline: [`b5efac2e781c08a3618f344a8d4352be7081ae47`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/commit/b5efac2e781c08a3618f344a8d4352be7081ae47). Follow-up documentation and integrity work remains on the **same draft branch**, not `main`.
+
+**Milestone category:** `NATIVE_CONTINUOUS_LEARNING_RESEARCH_CANDIDATE`  
+**Engineering qualification:** `ENGINEERING_HOLD` · **Production:** `HOLD`  
+**Developer Seal:** `CJB-DEV-2026` · **Runtime Codex dependency:** none
+
+**Achievement:** The existing CPU-native 12→8→3→8→12 autoencoder now has a published development implementation for hash-pinned checkpoint continuation, bounded replay, policy-based telemetry admission, independent candidate evaluation, shadow-only approval and exact-parent rollback. On controlled *synthetic* curricula, four three-checkpoint chains (12 candidates) passed reported holdout/regression gates; the repository runner passed 116 tests, including 36 neural tests, and the investigator suite passed 43. These results are **operator/Codex-reported**, not independent production qualification.
+
+**Qualification boundary:** Original 50–200-endpoint investigation fixtures produced **zero eligible native training windows**; the fresh Docker matrix was **NOT_RUN** due to socket permission denial. Synthetic reconstruction error improvements do **not** establish better attack detection or real-world generalization. Live monitoring, automatic containment, and production model promotion were not enabled.
+
+**Traceability:** [Continuous-learning runbook](components/neural/docs/CONTINUOUS.md) · [qualification report](reports/CONTINUOUS-LEARNING.md) · [engineering blockers, issue #4](https://github.com/BeaconComputingInitiative/BCI-Orbit11/issues/4). Original local evidence, datasets and private checkpoints were not uploaded by this documentation update.
+
+### Milestone engineering detail
+
+
 
 **Status:** `ENGINEERING_HOLD` · **Production:** `HOLD` · **Runtime Codex/hosted-LLM dependency:** none.  
 **Development source:** [`feature/orbit11-native-continuous-learning`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/tree/feature/orbit11-native-continuous-learning), initially published at commit [`b5efac2`](https://github.com/BeaconComputingInitiative/BCI-Orbit11/commit/b5efac2e781c08a3618f344a8d4352be7081ae47). Review in [draft PR #5](https://github.com/BeaconComputingInitiative/BCI-Orbit11/pull/5); qualification blockers tracked in [issue #4](https://github.com/BeaconComputingInitiative/BCI-Orbit11/issues/4). **This development work is not merged into `main`.**
