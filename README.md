@@ -53,6 +53,16 @@ The public benchmark portfolio is intended for enterprise technology leaders, in
 
 These are sanitized evidence summaries, not a release of proprietary source or a claim of production readiness.
 
+## Enterprise opportunity | Intelligence Beyond Observation
+
+**Your infrastructure generates data. ORBIT11 is designed to turn it into understanding.**
+
+Developed for CTOs, CIOs, enterprise infrastructure teams, managed service providers, security operations, cloud operators and research institutions, ORBIT11 is seeking strategic development partnerships, enterprise research collaborations and early-stage investment.
+
+[Read the full commercial pitch — ORBIT11: Intelligence Beyond Observation](PITCH.md)
+
+ORBIT11 remains a research-stage architecture. The opportunity is to advance qualified intelligence and controlled pilot evaluation, not purchase a production-ready autonomous system.
+
 ## What ORBIT11 is
 
 ORBIT11 is an experimental **domain-specialized, multimodal, multi-task neural-symbolic and agentic intelligence architecture for computing environments**. Its purpose is to model relationships between what a system observes, what an operation means, and what happens as a consequence.
