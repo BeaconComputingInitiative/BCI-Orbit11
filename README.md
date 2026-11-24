@@ -86,6 +86,10 @@ Potential commercial paths include enterprise licensing and on-premises deployme
 
 **Your infrastructure generates data. ORBIT11 is designed to turn it into understanding.**
 
+**Chance Joaquin Boone**  
+Founder & Engineer, Beacon Computing Initiative  
+Developer Seal: `CJB-DEV-2026`
+
 **Beacon Computing Initiative**  
 Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
 
