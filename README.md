@@ -12,6 +12,16 @@
 
 > Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
 
+## Enterprise opportunity | Intelligence Beyond Observation
+
+**Your infrastructure generates data. ORBIT11 is designed to turn it into understanding.**
+
+Developed for CTOs, CIOs, enterprise infrastructure teams, managed service providers, security operations, cloud operators and research institutions, ORBIT11 is seeking strategic development partnerships, enterprise research collaborations and early-stage investment.
+
+[Read the full commercial pitch — ORBIT11: Intelligence Beyond Observation](PITCH.md)
+
+ORBIT11 remains a research-stage architecture. The opportunity is to advance qualified intelligence and controlled pilot evaluation, not purchase a production-ready autonomous system.
+
 ## Latest update | November 24, 2026 — Phase 05
 
 **Engineering PASS · Corpus fitting NOT_RUN · Research admission HOLD · Production HOLD**
@@ -52,16 +62,6 @@ The public benchmark portfolio is intended for enterprise technology leaders, in
 [Explore all benchmark reports](benchmarks/README.md) · [Experiment methodology](benchmarks/docker/METHODOLOGY.md)
 
 These are sanitized evidence summaries, not a release of proprietary source or a claim of production readiness.
-
-## Enterprise opportunity | Intelligence Beyond Observation
-
-**Your infrastructure generates data. ORBIT11 is designed to turn it into understanding.**
-
-Developed for CTOs, CIOs, enterprise infrastructure teams, managed service providers, security operations, cloud operators and research institutions, ORBIT11 is seeking strategic development partnerships, enterprise research collaborations and early-stage investment.
-
-[Read the full commercial pitch — ORBIT11: Intelligence Beyond Observation](PITCH.md)
-
-ORBIT11 remains a research-stage architecture. The opportunity is to advance qualified intelligence and controlled pilot evaluation, not purchase a production-ready autonomous system.
 
 ## What ORBIT11 is
 
