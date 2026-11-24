@@ -1,18 +1,20 @@
 <!-- BEACON COMPUTING INITIATIVE | Developer Seal: CJB-DEV-2026 -->
 # ORBIT11
-### Native Computational Intelligence
+### Native Agentic Computational Intelligence
 
 **BEACON COMPUTING INITIATIVE** · **Developer Seal: `CJB-DEV-2026`**
 
-*A coordinated neural intelligence architecture designed to learn computing behavior, interpret operational language, correlate environmental evidence, and improve through qualified continual learning.*
+*A coordinated neural-symbolic and agentic intelligence architecture designed to observe, learn, interpret, investigate and reason about computing environments through specialized neural networks, adaptive planning and qualified continual learning.*
 
-`RESEARCH SYSTEM` · `CPU-FIRST` · `LOCAL EXECUTION`
+`AGENTIC INTELLIGENCE` · `MULTIMODAL NEURAL LEARNING` · `CPU-FIRST` · `LOCAL EXECUTION`
 
 > Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
 
 ## Latest update | November 24, 2026 — Phase 05
 
 **Engineering PASS · Corpus fitting NOT_RUN · Research admission HOLD · Production HOLD**
+
+The existing Adaptive Investigator v0.1.0 remains part of ORBIT11. The new neural training infrastructure complements, rather than replaces, its evidence-adaptive planning and investigation capabilities. Learned neural planning and live integration remain unqualified.
 
 The native language-training infrastructure is implemented in the local development environment. Codex reports hash-bound admission, bounded CPU fitting, resumable checkpoints, per-head evaluation, and coordinator dispatch using the shared training lock, including native direct fitting APIs.
 
@@ -33,13 +35,51 @@ These are operator-reported local engineering results, not independently reprodu
 
 ## What ORBIT11 is
 
-ORBIT11 is an experimental **domain-specialized, multimodal, multi-task neural learning architecture for computing environments**. Its purpose is to model relationships between what a system observes, what an operation means, and what happens as a consequence.
+ORBIT11 is an experimental **domain-specialized, multimodal, multi-task neural-symbolic and agentic intelligence architecture for computing environments**. Its purpose is to model relationships between what a system observes, what an operation means, and what happens as a consequence.
 
 Rather than treating a command, process, network connection or filesystem change as an isolated event, ORBIT11 aims to learn their patterns and relationships, construct contextual representations, and assess whether available evidence supports an explanation.
 
 Cybersecurity is a major application of that intelligence, alongside systems administration, behavioral forecasting, operational analysis and evidence reconstruction. It is not the sole definition of the model.
 
 ORBIT11 is a coordinated, heterogeneous family of seven specialized neural networks: conceptually a neural model cluster. It is not currently a distributed compute cluster, decentralized swarm, or mixture-of-experts model with learned routing. Its language component is a discriminative Transformer encoder, not a text-generating LLM. No external pretrained LLM is required by the design. Learned multimodal reasoning and independently validated operational intelligence remain research objectives.
+
+## Two complementary intelligence layers
+
+| Neural intelligence | Agentic intelligence |
+|---|---|
+| Learns numerical behavior and linguistic representations | Selects permitted investigative tasks based on evidence |
+| Detects statistical anomalies and predicts subsequent behavior | Prioritizes cases and determines whether correlation is warranted |
+| Classifies operational language and semantic relationships | Identifies missing evidence and selects adaptive follow-up requests |
+| Learns from qualified training data | Applies evidence sufficiency, abstention and bounded decision logic |
+
+The neural models supply representations and predictions. The existing agentic engine supplies investigative direction, conditional sequencing and evidence-grounded decision rules. Connecting qualified neural inference to the agentic engine is a research objective, not a claim of a deployed learned planner.
+
+### Adaptive Investigator v0.1.0 — existing agentic capabilities
+
+The [Adaptive Investigator](components/agentic/README.md) is a bounded, read-only evidence-adaptive investigation engine. Its eight-stage workflow is already implemented in the committed repository:
+
+1. Validate and inventory hash-verified evidence.
+2. Assess sensor coverage and missing stable identities.
+3. Rank investigative cases without inferring malicious intent.
+4. Conditionally correlate eligible same-host evidence using the existing deterministic correlation rules.
+5. Assess evidence sufficiency and abstain when evidence is weak or incomplete.
+6. Select follow-up evidence requests based on current observations and gaps.
+7. Generate non-executable recommendations for review.
+8. Seal a hashed investigative journal and report.
+
+| Capability | Implementation status |
+|---|---|
+| Adaptive task selection and bounded investigative planning | Implemented |
+| Case prioritization and conditional evidence correlation | Implemented |
+| Evidence sufficiency and adaptive follow-up selection | Implemented |
+| Immutable tool allowlist, step/time budgets and failure handling | Implemented |
+| Hash-verified investigative reports and review GUI | Implemented |
+| Learned neural planning and integrated multimodal reasoning | Not qualified |
+| Self-directed learning from investigations or autonomous remediation | Not qualified |
+
+The investigator is deterministic and evidence-adaptive, not a reinforcement-learning agent or unrestricted tool-execution system. It can suggest additional evidence requests; it cannot autonomously execute them, run arbitrary commands, invoke privileged actions or authorize containment. Reports explicitly preserve incomplete or degraded states. Existing source is committed; live installation and integrated neural inference on the current host are unverified.
+
+References: [Adaptive investigation architecture](docs/AGENTIC-INVESTIGATION.md) · [Investigator threat model](components/agentic/docs/THREAT-MODEL.md).
 
 ## Development history | Newest first
 
@@ -63,29 +103,38 @@ ORBIT11 is a coordinated, heterogeneous family of seven specialized neural netwo
 
 Detailed chronology: [Developer's Log](DEVELOPERS_LOG.md). The [prior full research record](https://github.com/BeaconComputingInitiative/BCI-Orbit11/blob/8a471dcbe582ea6c2f8a7fb42e7987f888ac0b1c/README.md) preserves earlier metrics, qualification failures, source references and superseded plans.
 
-## Neural architecture
+## Neural and agentic architecture
 
 ```mermaid
 flowchart TD
-    A["Environmental observations"] --> B["Numerical feature representation"]
+    O["Environmental evidence"] --> B["Numerical features"]
     T["Commands, scripts and operational language"] --> K["Native reversible tokenizer"]
-    B --> AE["Autoencoder: anomaly representation"]
-    B --> M["Predictive MLPs: behavioral forecasts"]
-    K --> E["Transformer encoder: language representation"]
-    AE --> F["Multimodal representation interface"]
-    E --> F
-    M -.-> G["Evidence correlation and contextual assessment — target"]
-    F -.-> G
-    G -.-> U["Uncertainty, abstention and evidence requirements"]
-    C["One learning coordinator"] --> L["Admission and shared training lock"]
+    subgraph N["Neural intelligence — seven specialized networks"]
+      B --> AE["Anomaly autoencoder"]
+      B --> M["Five predictive MLPs"]
+      K --> E["Language Transformer"]
+      AE --> F["131-dimensional fusion interface"]
+      E --> F
+    end
+    subgraph A["Agentic intelligence — Adaptive Investigator v0.1.0"]
+      V["Verify and inventory evidence"] --> R["Coverage assessment and triage"]
+      R --> P["Conditional correlation"]
+      P --> S["Evidence sufficiency and abstention"]
+      S --> H["Adaptive follow-ups and recommendations"]
+      H --> J["Hash-sealed review report"]
+    end
+    O --> V
+    F -.-> P
+    M -.-> P
+    C["Single learning coordinator"] --> L["Admission and shared training lock"]
     L --> AE
     L --> M
     L --> E
-    E --> Q["Evaluation, checkpoint lineage and qualification"]
+    E --> Q["Evaluation and checkpoint qualification"]
     Q -.-> C
 ```
 
-The diagram represents the local design and intended integration, not a verified live execution graph. Dashed lines denote proposed learned integration or feedback. The initial fusion interface concatenates representations; learned fusion remains unqualified.
+The diagram distinguishes the existing neural architecture and deterministic agentic workflow from their proposed learned integration. Dashed links from neural representations to agentic correlation indicate future qualified inference; they are not verified runtime connections. The initial fusion interface concatenates representations; learned fusion remains unqualified. The learning coordinator manages eligible training, not unrestricted agent execution.
 
 | Neural component | Structure / objective | Parameters |
 |---|---|---:|
@@ -142,7 +191,7 @@ SATELLITE1 is excluded from active ORBIT11 architecture, ingestion, source regis
 - Establish independent supervision review, frozen holdout, resource qualification and explicit expiring authorization.
 - Run bounded, coordinator-managed research fitting with resumable checkpoint lineage.
 - Measure per-head accuracy, macro-F1, semantic discrimination, uncertainty and behavioral regressions.
-- Qualify learned multimodal representations, evidence sufficiency, contextual assessment and abstention.
+- Integrate qualified neural inference with the existing Adaptive Investigator; measure incremental value over deterministic rules and preserve evidence sufficiency, contextual assessment and abstention.
 - Require independent operational evaluation and separate production authorization before promotion.
 - After Stage 8 production qualification, audit the deployed version and remove obsolete files only with verified dependencies, reviewed deletion manifest, recovery backup and post-cleanup requalification.
 
