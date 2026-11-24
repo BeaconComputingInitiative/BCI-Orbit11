@@ -6,6 +6,8 @@
 
 *A coordinated neural-symbolic and agentic intelligence architecture designed to observe, learn, interpret, investigate and reason about computing environments through specialized neural networks, adaptive planning and qualified continual learning.*
 
+**Market focus:** Enterprise AIOps · IT Operations Intelligence · Cybersecurity Intelligence
+
 `AGENTIC INTELLIGENCE` · `MULTIMODAL NEURAL LEARNING` · `CPU-FIRST` · `LOCAL EXECUTION`
 
 > Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
@@ -42,6 +44,34 @@ Rather than treating a command, process, network connection or filesystem change
 Cybersecurity is a major application of that intelligence, alongside systems administration, behavioral forecasting, operational analysis and evidence reconstruction. It is not the sole definition of the model.
 
 ORBIT11 is a coordinated, heterogeneous family of seven specialized neural networks: conceptually a neural model cluster. It is not currently a distributed compute cluster, decentralized swarm, or mixture-of-experts model with learned routing. Its language component is a discriminative Transformer encoder, not a text-generating LLM. No external pretrained LLM is required by the design. Learned multimodal reasoning and independently validated operational intelligence remain research objectives.
+
+## Market focus | Enterprise AIOps and computational intelligence
+
+**Intelligence designed to learn the environment it operates within.**
+
+ORBIT11 is being developed as a locally operated computational intelligence engine for enterprise AI for IT operations (AIOps), intelligent infrastructure diagnostics and evidence-adaptive investigation. Cybersecurity is a principal application, not the limit of its intended use. The long-term objective is qualified, increasingly autonomous IT operations with auditable decisions and explicit action boundaries.
+
+| Target market | Intended application |
+|---|---|
+| **Enterprise AIOps — primary** | Operational event interpretation, behavioral forecasting, evidence correlation and assisted root-cause investigation |
+| Enterprise IT and managed services | System and endpoint diagnostics, contextual baselines and investigation prioritization |
+| Cybersecurity and security operations | Anomaly interpretation, incident triage and evidence-grounded investigations |
+| Digital forensics | Evidence reconstruction, lineage verification and hypothesis assessment |
+| Cloud and edge infrastructure | Workload behavior analysis and resource-conscious local intelligence |
+| AI research | Specialized neural model families, neural-symbolic reasoning, agentic planning and qualified continual learning |
+
+**Intended users:** systems administrators, infrastructure and reliability engineers, SOC analysts, managed service providers, enterprise technology teams, and researchers studying locally operated intelligence.
+
+### Design differentiators
+
+- **Specialized neural intelligence:** distinct numerical and language learning objectives instead of relying on a general-purpose generative LLM.
+- **Agentic investigation:** an existing bounded investigator selects evidence-dependent analysis steps, assesses sufficiency and recommends follow-up actions.
+- **Environmental context:** the target integration connects observed behavior, operational language and evidence-supported explanations.
+- **Qualified continual learning:** centralized admission, shared training locks, resumable checkpoints and evaluation before promotion.
+- **Local, CPU-first operation:** designed for on-premises and privacy-conscious environments without mandatory external LLM services.
+- **Auditable decision boundaries:** integrity manifests, provenance, explicit uncertainty and human authorization for consequential actions.
+
+**Market readiness:** research and engineering qualification, not a production enterprise offering. The target applications are development objectives, not demonstrated commercial deployments, independently validated performance or claims of autonomous remediation. The current investigator is read-only; learned cross-modal planning, representative enterprise evaluation, scale testing and production acceptance remain outstanding. ORBIT11 is not presented as a replacement for SIEM, EDR, observability or IT service management products.
 
 ## Two complementary intelligence layers
 
