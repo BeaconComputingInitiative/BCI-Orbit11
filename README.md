@@ -1,14 +1,152 @@
-# BCI-Orbit11
+<!-- BEACON COMPUTING INITIATIVE | Developer Seal: CJB-DEV-2026 -->
+# ORBIT11 — BCI Orbital Cyber Defense AI
 
 **BEACON COMPUTING INITIATIVE**  
 **Developer Seal:** `CJB-DEV-2026`  
-**Project:** BCI Orbital Cyber Defense AI  
-**Reporting order:** Most recent first  
-**Current qualification:** **HOLD — research-only; production disabled**  
-**README content integrity:** SHA-256 manifest should be generated from the exported README bytes; GitHub blob SHA is not a SHA-256 digest.
+**Latest engineering update:** 2026-11-24 UTC · Phase 05  
+**Platform:** Kubuntu / Ubuntu Linux · CPU-first local research  
+**Qualification:** Local engineering integration PASS (reported) · **Training HOLD · Production HOLD**  
+**README SHA-256:** [SHA256SUMS](SHA256SUMS) (external file digest, not Git blob SHA).
 
+> Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
 
-## Latest engineering candidate — November 22, 2026 (UTC): Adaptive Investigator v0.1.0
+ORBIT11 is a domain-specialized cybersecurity and systems-intelligence research project. Its current development direction combines numerical anomaly detection, behavioral prediction and a native language Transformer under a single learning coordinator. The goal is to interpret computing activity, correlate observations with their context, and develop evidence-grounded assessments without equating model predictions with confirmed incidents.
+
+The name does not denote an 11-billion-parameter language model. ORBIT11 is not a general-purpose generative chatbot and does not require an external pretrained LLM.
+
+**Publication boundary:** The following November 24 status describes operator-reported local installation and qualification results. The GitHub checkout retains its own versioned source baseline; newer local trainers, datasets, encoder files, reports and checkpoints have not been published by this documentation change. Local tests are not GitHub CI or production certification.
+
+## Current architecture
+
+```mermaid
+flowchart TD
+    A["APOGEE: observation"] --> O["System / network / process / filesystem telemetry"]
+    A --> T["BCI Terminal metadata"]
+    O --> R["Existing source registry and admission"]
+    T --> R
+    D["Synthetic language corpus"] --> R
+    C["Single learning coordinator v0.1.5"] --> L["Shared training lock"]
+    L --> N["Native neural package"]
+    R --> N
+    N --> B["Behavioral autoencoder and predictive MLPs"]
+    N --> E["Existing tokenizer + language Transformer"]
+    B --> F["Fusion interface — engineering only"]
+    E --> F
+    F -.-> P["PARALLAX: learned correlation and reasoning — target"]
+    P -.-> G["LAGRANGE: defensive assessment — shadow only"]
+    P -.-> X["PERIGEE: authorized research — scope gated"]
+    N --> Q["Checkpoint lineage, replay and qualification"]
+    Q -.-> C
+```
+
+The diagram describes the consolidated local architecture and planned integration, not an assertion that all pathways are operational. The existing autoencoder and predictive MLPs remain specialized; the language Transformer is an additional compatible representation, not a replacement for numerical telemetry. All supported training paths should use the existing scheduling and integrity infrastructure. Full shared-lock coverage and language dispatch are not yet qualified.
+
+### Four orbital divisions
+
+| Division | Function | Boundary |
+|---|---|---|
+| **APOGEE** | Observation, monitoring, detection | Authorized collection; preserve uncertainty and source visibility |
+| **PARALLAX** | Investigation, interpretation, correlation | Evidence-grounded hypotheses and abstention |
+| **LAGRANGE** | Defensive assessment and response proposals | Shadow-only; no automatic containment authorization |
+| **PERIGEE** | Authorized security research and evaluation | Explicit scope and approval; no unrestricted execution |
+
+**Active scope exclusion:** SATELLITE1 is a separate project and is excluded from active ORBIT11 ingestion, source registration, architecture, correlation, training and future plans unless expressly reintroduced. Historical documentation and source references are retained as audit records; this README does not remove legacy code or claim all references have been migrated.
+
+## Neural intelligence specifications
+
+| Model family | Architecture / objective | Status |
+|---|---|---|
+| Native numerical autoencoder | 12 → 8 → 3 → 8 → 12; 271 weights and biases; reconstruction anomaly score | Existing architecture preserved |
+| Terminal prediction | 44 → 16 → 9; 873 parameters; next command category | Local trainer; eligibility and schema qualification required |
+| Network / process / system / filesystem predictors | Small regression MLPs, 284 parameters combined | Local domain trainers; filesystem scope-gated |
+| Native language encoder v0.1.0 | 682,356 parameters; four Transformer layers, four attention heads per layer | Installed locally; untrained |
+| Initial multimodal interface | 128-dimensional language embedding + 3-dimensional autoencoder latent = 131 dimensions | Shape tested; learned fusion not qualified |
+
+The combined inspected architectural capacity is **683,784 parameters**, excluding future fusion layers and unrecovered historical research models. This is a parameter inventory, not the size of a single trained checkpoint or a measure of intelligence.
+
+| Language encoder property | Local implementation |
+|---|---|
+| Framework | Python / PyTorch 2.9.1+debian, CPU FP32 |
+| Tokenizer | Existing reversible 303-token BCI vocabulary |
+| Maximum context | 512 tokens |
+| Embedding / feed-forward width | 128 / 256 |
+| Prediction outputs | 10 supervised outputs sharing one encoder |
+| Current weights | No trained language checkpoint |
+
+The ten supervised outputs cover outer language, natural language, syntax, execution structure, semantic class, operational domain, ambiguity, embedded languages (multilabel), runtime-verification requirement and semantic-pair relation. Predictions of syntax or intent do not prove execution. Learned cross-modal reasoning is a future qualification objective.
+
+## Language corpus and qualification
+
+| Split | Records | Text occurrences |
+|---|---:|---:|
+| Train | 120,000 | 148,000 |
+| Validation | 15,000 | 18,500 |
+| Test | 15,000 | 18,500 |
+| **Total** | **150,000** | **185,000** |
+
+The synthetic corpus contains 35,000 semantic pairs (20,000 related and 15,000 distinct). Local checks verified all record hashes, detected no exact cross-split text or scenario-family overlap and found zero tokenizer context overflows. Shared synthetic templates limit the strength of generalization claims. The review package covers 1,759 training templates and 73 priority examples representing 126 observed label values. A 300-example independent holdout is proposed, not populated. **Zero language records are currently authorized for training.** Historical canonical corpus and checkpoint recovery returned no candidates on the current installation.
+
+## Latest engineering milestones — November 18–24, 2026
+
+| Milestone | Reported result / qualification |
+|---|---|
+| Evidence integration and historical reconciliation | Read-only development; unresolved records and source visibility limitations retained |
+| Adaptive Investigator v0.1.0 | 42 local tests; one repository integration test skipped in isolated overlay |
+| Enterprise native-continuation lab | Software fixture: 158 tests; 50–200 synthetic endpoint scenarios. Associated actual Docker experiment launched zero containers; experiment HOLD |
+| Observation and domain trainers | Existing local observation engine, terminal and domain trainers consolidated |
+| Consolidation v0.1.4 | Shared execution lock for terminal/domain trainers; 12/12 regression tests |
+| Unified integration v0.1.8 | Existing coordinator v0.1.5, source registration, streaming tokenizer adapter and native continuation CLI lock; 6/6 coordinator regressions |
+| Native language encoder v0.1.0 | Eight engineering checks and eight corpus forward-pass fixtures; no fitting |
+| Targeted manifest reconciliation | Two stale entries reconciled to published feature-branch digests; both local manifests and isolated regression suite passed |
+| Phase 05 Codex handoff | Training-loop implementation, admission, checkpoint management and dispatch assigned; completion not verified |
+
+For chronological steps, evidence boundaries, failed attempts and recovery decisions, see the [Developer's Log](DEVELOPERS_LOG.md).
+
+## Current release gates and development roadmap
+
+| Gate | Decision |
+|---|---|
+| Local source integrity and isolated regressions | PASS, reported |
+| Language encoder and tokenizer engineering | PASS, reported |
+| Supported terminal, domain and native continuation CLI lock paths | PASS, reported; direct API coverage pending |
+| Historical corpus and checkpoint recovery | HOLD — unavailable |
+| Language admission, independent review and authorization | HOLD |
+| Independent real-world evaluation | HOLD |
+| Language training loop and coordinator dispatch | Assigned to Codex; completion unverified |
+| Trained language checkpoint / learned multimodal fusion | NOT QUALIFIED |
+| Production promotion / active containment | HOLD / disabled |
+
+1. **Admission:** review provenance, supervision, scope, leakage and authorization; freeze independent evaluation.
+2. **Training:** implement a coordinator-managed multi-task loop with CPU throughput benchmarking, immutable checkpoint lineage, validation-based selection and shared-lock enforcement.
+3. **Evaluation:** measure per-head accuracy, macro-F1, semantic discrimination, failure modes and behavioral regressions on qualified held-out data.
+4. **Integration:** qualify learned multimodal fusion, evidence sufficiency, abstention and operational boundaries before any promotion.
+5. **Lifecycle:** after Stage 8 production qualification, audit the deployed version and remove obsolete files only with dependency/runtime evidence, a reviewed deletion manifest, verified recovery backup and post-cleanup requalification.
+
+Training proceeds **if and only if** all applicable integrity, scope, admission, authorization, leakage and qualification requirements pass. Research qualification does not grant production or containment approval. No additional coordinator, tokenizer, database or standalone scheduling service is required by the target design.
+
+## Repository quick start
+
+The commands below validate or inspect the currently committed experimental source, not the unpublished local Phase 05 implementation. They do not install or activate collectors or train models.
+
+```bash
+# BEACON COMPUTING INITIATIVE | Developer Seal: CJB-DEV-2026
+python3 -B scripts/check.py
+sha256sum --check --strict SHA256SUMS
+```
+
+- [Developer's Log](DEVELOPERS_LOG.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL-CARD.md)
+- [Getting started](docs/GETTING-STARTED.md) · [Validation](docs/VALIDATION.md) · [Security](SECURITY.md)
+- [Contributing](CONTRIBUTING.md) · [Source provenance](docs/SOURCE-PROVENANCE.json) · [Roadmap](docs/ROADMAP.md)
+
+The separate SOURCE-SHA256SUMS is retained as a historical source snapshot, not regenerated to disguise intentional documentation changes.
+
+---
+
+## Historical engineering record (prior to November 24)
+
+The following sections retain prior reported results, earlier terminology and historical implementation instructions for traceability. Their dates and qualifications govern interpretation; the current status and active scope above supersede earlier plans.
+
+### November 22, 2026 (UTC) — Adaptive Investigator v0.1.0 (historical candidate)
 
 **NEW:** An eight-stage, immutable-allowlist, evidence-adaptive *read-only* investigation engine. It verifies JSONL/ORBIT11 host chain evidence, prioritizes anonymized cases, reuses the existing deterministic neural correlation rules when warranted, applies sufficiency gates, and proposes non-executable next evidence requests. Every stage is journal-hashed; failures are preserved as sanitized `DEGRADED_HOLD` reports. A PyQt6 review console verifies the report and SHA sidecar before display. A Docker simulation covers 50–200 **synthetic** endpoints with network disabled.
 
@@ -19,7 +157,7 @@
 - [Investigator threat model](components/agentic/docs/THREAT-MODEL.md)
 - [Candidate CI workflow](.github/workflows/agentic-investigator-tests.yml)
 
-## Latest engineering candidate — November 22, 2026 (UTC)
+### November 22, 2026 (UTC) — Historical intake candidate (excluded from active scope)
 
 **SATELLITE1 ↔ ORBIT11 intake v0.1.0** — separate authenticated telemetry receiver, encrypted evidence quarantine, redacted APOGEE/PARALLAX timeline projection and an approval-gated host audit-chain handoff.
 
@@ -31,7 +169,7 @@
 
 No raw personal phone telemetry, signing keys, enrollment tokens, private checkpoints or approved runtime changes were committed.
 
-## Latest research update — November 17, 2026
+## Historical research update — November 17, 2026
 
 **Status:** **RESEARCH_ONLY · Operational qualification HOLD · PRODUCTION HOLD**  
 **Evidence boundary:** The results below are **reported outcomes from local Kali/ORBIT11 workspaces**, supplied by the project operator. They are not GitHub CI results, not independently reproduced by this repository update, and do not mean the newer v0.6–v1.4 research workspaces or private checkpoints have been committed here.
@@ -236,7 +374,7 @@ The latest status appears first. Each reported result must identify whether it i
 
 ---
 
-## Preserved repository documentation
+## Preserved repository documentation — original experimental import
 
 
 **BEACON COMPUTING INITIATIVE**  
