@@ -8,7 +8,7 @@
 
 **Market focus:** Enterprise AIOps · IT Operations Intelligence · Cybersecurity Intelligence
 
-`AGENTIC INTELLIGENCE` · `MULTIMODAL NEURAL LEARNING` · `CPU-FIRST` · `LOCAL EXECUTION`
+`AGENTIC INTELLIGENCE` · `MULTIMODAL NEURAL LEARNING` · `CPU-FIRST` · `PUBLIC PROJECT SHOWCASE`
 
 > Observe accurately. Preserve faithfully. Analyze transparently. Communicate securely. Act deliberately.
 
@@ -33,7 +33,7 @@ The native language-training infrastructure is implemented in the local developm
 
 **Next:** qualify the selected training scope, independently review its supervision, establish a qualified holdout, benchmark resources, and obtain explicit expiring research authorization.
 
-These are operator-reported local engineering results, not independently reproduced GitHub CI results. Private evidence reports, recovery snapshots, datasets and checkpoints are not included in this documentation change. The public source baseline and newer local implementation are distinct.
+These are operator-reported local engineering results, not independently reproduced GitHub CI results. Private evidence reports, recovery snapshots, datasets and checkpoints are not included in this documentation change. The public documentation snapshot and local implementation are distinct.
 
 ## What ORBIT11 is
 
@@ -86,7 +86,7 @@ The neural models supply representations and predictions. The existing agentic e
 
 ### Adaptive Investigator v0.1.0 — existing agentic capabilities
 
-The [Adaptive Investigator](components/agentic/README.md) is a bounded, read-only evidence-adaptive investigation engine. Its eight-stage workflow is already implemented in the committed repository:
+The [Adaptive Investigator](docs/AGENTIC-INVESTIGATION.md) is a bounded, read-only evidence-adaptive investigation engine. Its eight-stage workflow was implemented in the earlier source baseline:
 
 1. Validate and inventory hash-verified evidence.
 2. Assess sensor coverage and missing stable identities.
@@ -107,9 +107,9 @@ The [Adaptive Investigator](components/agentic/README.md) is a bounded, read-onl
 | Learned neural planning and integrated multimodal reasoning | Not qualified |
 | Self-directed learning from investigations or autonomous remediation | Not qualified |
 
-The investigator is deterministic and evidence-adaptive, not a reinforcement-learning agent or unrestricted tool-execution system. It can suggest additional evidence requests; it cannot autonomously execute them, run arbitrary commands, invoke privileged actions or authorize containment. Reports explicitly preserve incomplete or degraded states. Existing source is committed; live installation and integrated neural inference on the current host are unverified.
+The investigator is deterministic and evidence-adaptive, not a reinforcement-learning agent or unrestricted tool-execution system. It can suggest additional evidence requests; it cannot autonomously execute them, run arbitrary commands, invoke privileged actions or authorize containment. Reports explicitly preserve incomplete or degraded states. The earlier source baseline contained this implementation; the current public checkout is documentation-only. Live installation and integrated neural inference on the current host are unverified.
 
-References: [Adaptive investigation architecture](docs/AGENTIC-INVESTIGATION.md) · [Investigator threat model](components/agentic/docs/THREAT-MODEL.md).
+References: [Adaptive investigation architecture](docs/AGENTIC-INVESTIGATION.md).
 
 ## Development history | Newest first
 
@@ -131,7 +131,7 @@ References: [Adaptive investigation architecture](docs/AGENTIC-INVESTIGATION.md)
 | 2026-11-15 | Unified qualification and leakage gates; planning and hypothesis diagnostics failed |
 | 2026-11-14 | Original checkpoint and canonical corpus review; no operational promotion |
 
-Detailed chronology: [Developer's Log](DEVELOPERS_LOG.md). The [prior full research record](https://github.com/BeaconComputingInitiative/BCI-Orbit11/blob/8a471dcbe582ea6c2f8a7fb42e7987f888ac0b1c/README.md) preserves earlier metrics, qualification failures, source references and superseded plans.
+Detailed chronology: [Developer's Log](DEVELOPERS_LOG.md). Historical research and qualification limitations are preserved in the Developer's Log and earlier documentation.
 
 ## Neural and agentic architecture
 
@@ -227,18 +227,14 @@ SATELLITE1 is excluded from active ORBIT11 architecture, ingestion, source regis
 
 Training proceeds **if and only if** all applicable integrity, provenance, scope, admission, resource, supervision, authorization and evaluation gates pass. Research PASS does not grant production approval.
 
-## Repository and reproducibility
+## Public project showcase
 
-Current development platform: Kubuntu / Ubuntu Linux. The committed experimental baseline is distinct from newer local development. Validate the committed source without installing or activating services:
+This branch is a documentation-only project presentation. Implementation source, executable scripts, model assets, laboratory fixtures and build/deployment files are not distributed in the current checkout. ORBIT11's active development and qualification are maintained separately from this public presentation. Earlier Git revisions and branches may still contain historical implementation material; removing files from the current branch is not a confidentiality or history-erasure guarantee.
 
-```bash
-# BEACON COMPUTING INITIATIVE | Developer Seal: CJB-DEV-2026
-python3 -B scripts/check.py
-sha256sum --check --strict SHA256SUMS
-```
+Technical documentation describes historical engineering and intended architecture, not a downloadable or currently deployable product. Installation and source-test instructions in historical documents are retained for context only and do not apply to this checkout.
 
-See [Architecture](docs/ARCHITECTURE.md), [Model card](docs/MODEL-CARD.md), [Getting started](docs/GETTING-STARTED.md), [Validation](docs/VALIDATION.md), [Security](SECURITY.md), [Contributing](CONTRIBUTING.md), [Source provenance](docs/SOURCE-PROVENANCE.json) and [Roadmap](docs/ROADMAP.md). Earlier component documentation describes its historical source revision.
+See [Architecture](docs/ARCHITECTURE.md), [Model card](docs/MODEL-CARD.md), [Adaptive investigation](docs/AGENTIC-INVESTIGATION.md), [Validation](docs/VALIDATION.md), [Security](SECURITY.md), [Roadmap](docs/ROADMAP.md) and [Developer's Log](DEVELOPERS_LOG.md).
 
-**Integrity:** [SHA256SUMS](SHA256SUMS) records the README digest. Historical SOURCE-SHA256SUMS is retained unchanged. A digest establishes byte identity, not authorization or authenticity. No private telemetry, training data, credentials or checkpoints are published by this change.
+**Integrity:** [SHA256SUMS](SHA256SUMS) covers the current documentation snapshot. A digest establishes byte identity, not authorization or authenticity. This publication does not include current implementation files, private telemetry, credentials, training data or trained checkpoints.
 
 **Beacon Computing Initiative | CJB-DEV-2026**

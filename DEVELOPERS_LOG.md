@@ -11,6 +11,10 @@
 
 This document tracks HOW ORBIT11 should be developed, and WHAT was actually completed. A documented procedure is not evidence that an operation was performed. Record a PASS only when the exact artifact and test report prove that the stated gates passed.
 
+## 2026-11-24 UTC — Public presentation transition
+
+The current default-branch checkout is being converted into a documentation-only showcase at the project owner's request. The existing source history is retained; this change does not erase earlier commits or make existing public branches private. Local development and runtime files are outside the scope of this repository operation. Historical procedures below are archival context, not instructions to install or update from the documentation-only checkout. Do not pull this source-removal commit into an active development worktree without an independent backup and a separate source remote.
+
 ## 1. Confirm the current engineering baseline
 
 The source integration contains five experimental component families: host (0.1.0), neural (0.2.0), expansion (0.3.0), rate-aware (0.5.1), and console (0.8.3). The source integration reported 107 passing tests and an 11-page PyQt6 offscreen smoke test. Those are historical engineering results, not production certification. No live service, personal evidence store, private model checkpoint, or host-data corpus was imported by that commit.
