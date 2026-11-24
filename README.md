@@ -35,6 +35,24 @@ The native language-training infrastructure is implemented in the local developm
 
 These are operator-reported local engineering results, not independently reproduced GitHub CI results. Private evidence reports, recovery snapshots, datasets and checkpoints are not included in this documentation change. The public documentation snapshot and local implementation are distinct.
 
+## Enterprise benchmarks & validation
+
+**200 logical endpoints · 16,000 synthetic observations · 158 software-fixture tests passed (reported)**
+
+The public benchmark portfolio is intended for enterprise technology leaders, infrastructure and reliability teams, managed service providers, security operations and AI researchers evaluating ORBIT11.
+
+| Validation | Result |
+|---|---|
+| [Enterprise-200 native continuation](benchmarks/docker/ENTERPRISE-200.md) | Synthetic fixture PASS; five behavioral families; held-out MSE and simulated outcome measurements published |
+| [Adaptive Investigator challenge](benchmarks/docker/ADAPTIVE-INVESTIGATOR.md) | 50–200 logical endpoints; reported artifact checks, not verified concurrent container count |
+| [Regression suites](benchmarks/regression/2026-11-24.md) | 158 tests in historical software fixture; 48 in latest reported Phase 05 run |
+| Actual 200-container experiment | HOLD — zero launched in documented sandbox attempts |
+| Runtime latency, throughput, CPU/RAM utilization | Pending measurement |
+
+[Explore all benchmark reports](benchmarks/README.md) · [Experiment methodology](benchmarks/docker/METHODOLOGY.md)
+
+These are sanitized evidence summaries, not a release of proprietary source or a claim of production readiness.
+
 ## What ORBIT11 is
 
 ORBIT11 is an experimental **domain-specialized, multimodal, multi-task neural-symbolic and agentic intelligence architecture for computing environments**. Its purpose is to model relationships between what a system observes, what an operation means, and what happens as a consequence.
