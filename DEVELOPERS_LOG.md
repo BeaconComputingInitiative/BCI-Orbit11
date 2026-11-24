@@ -167,6 +167,81 @@ Next authorized step:
 
 **Disposition:** engineering candidate; learned autonomous investigation, production deployment, network access, training and containment **HOLD**. Source-only rollback: revert feature commit; private operational state unchanged.
 
+## Weekly engineering record — 2026-11-18 through 2026-11-24 UTC
+
+**Beacon Computing Initiative | Developer Seal: CJB-DEV-2026**
+
+This retrospective supplements the existing November 22 entries above; it records local engineering and operator-reported results, not a claim that every local artifact is committed to GitHub. No private telemetry, credentials, personal paths, datasets or model weights are published here.
+
+### 2026-11-18 — Offline evidence integration and native learning inspection
+
+1. Qualified the v1.5 read-only evidence integration: 6,940 events and 2,012 links, 14/14 tests reported, and 168 pinned artifacts unchanged. Timestamp reversals remained explicitly classified rather than silently repaired (4 explained, 6 unexplained, 3 insufficient evidence).
+2. Inspected v1.6.5 native neural forward execution using synthetic fixtures; recorded tensor shapes, 18 activation summaries and a 2-by-64 embedding. No optimizer updates or checkpoint promotion occurred.
+3. Integrated v1.8 evidence adapters; 47 tests passed and 246 pinned files remained unchanged. Runtime isolation was blocked by a Bubblewrap NETLINK_ROUTE error; no eligible cases or real evaluation forwards were established.
+4. Kept intake, review, runtime and production on HOLD. Fixture behavior was not treated as proof of real-world inference.
+
+### 2026-11-19 — Historical evidence reconciliation
+
+1. Completed reconciliation tooling with 18 reported passing tests.
+2. Recorded 1,115 historical events still unreconciled because access to two pinned databases was denied.
+3. Preserved the admission gate: zero eligible records, no training, no actual model evaluation and no production promotion.
+
+### 2026-11-20 through 2026-11-21 — Kubuntu migration preparation
+
+1. Inventoried legacy ORBIT11 releases, historical training kits, native cognitive source, evidence reports and checkpoint candidates during the operating-system transition.
+2. Established preservation priorities for source, datasets, model lineage, validation artifacts and Docker assets; provided a guarded backup procedure.
+3. No verified restoration or migration completion for the legacy canonical corpus is claimed. No distinct November 21 ORBIT11 execution report was available for this retrospective.
+
+### 2026-11-22 — Investigation and intake candidates
+
+1. See the two existing dated entries above for the intake bridge and Adaptive Investigator v0.1.0, including their test counts and limitations.
+2. Retained offline/fixture-only qualification; no production promotion or containment authorization was established.
+3. The historical intake entry is preserved for audit purposes; it is superseded in active project scope by the November 24 exclusion decision below.
+
+### 2026-11-23 — Enterprise lab and native continuation
+
+1. Re-established the Kubuntu development baseline at main commit `8af02cd486aaa21bf0c7043932a2791fd832606f`; used a separate detached Docker lab worktree at `85b6b3e` for native continuous-learning work.
+2. Repaired Docker lab permissions; reported 50 synthetic endpoints, 59 events and 2 corroborated sequences. Evidence digests passed.
+3. Verified reported artifacts for 50, 100, 150 and 200 logical endpoints. These were synthetic/offline lab results, not live enterprise deployment.
+4. Ran the enterprise-200 software fixture: 158 tests passed; 11,000 discovery observations, 1,000 deviations, five simulated patterns and controls, and 5,000 verification observations. Recorded parent-to-child checkpoint lineage. The associated actual Docker experiment launched zero containers and remained EXPERIMENT_HOLD; fixture success is not equivalent to a real container experiment.
+5. Preserved native continuation admission, replay, independent qualification, versioned checkpoints and rollback mechanisms. Production remained HOLD.
+
+### 2026-11-24 — Local autonomous learning and scope control
+
+1. Installed the terminal autonomous trainer and observed an initial 20 events and 3 windows; HOLD_MORE_DATA, with no production promotion.
+2. Deployed the native observation engine for aggregate network, process, system and scoped filesystem observations; 11/11 engineering tests were reported. Preserved local-only collection, retention and feature contracts.
+3. Implemented domain prediction and coordinator v0.1.3; network, process and system objectives remain distinct from terminal prediction and numerical anomaly detection. Filesystem training remains scope-gated.
+4. **Scope decision:** exclude SATELLITE1 from all active ORBIT11 architecture, ingestion, source registration, training, correlation and future plans unless expressly reintroduced. Preserve the standalone project and historical audit records; do not delete them. This log entry is not evidence that all legacy repository references have been removed.
+5. Preserved telemetry collection; designated the existing coordinator as the sole proposed training scheduler rather than creating another autonomous system.
+
+### 2026-11-24 — Terminal language intake and collision prevention
+
+1. Verified the existing command metadata bridge and native numerical feature contract. Distinguished solo commands from scripts, pipelines, chains, heredocs and unknown syntax; retained uncertainty instead of fabricating runtime provenance. Metadata v2 compatibility with the legacy trainer still requires qualification.
+2. Built the language corpus: 150,000 synthetic records (120,000 train, 15,000 validation, 15,000 test), including 35,000 semantic pairs (20,000 related, 15,000 distinct). Verified record hashes, no exact cross-split text or scenario-family overlap; shared synthetic templates limit generalization.
+3. Qualified the existing reversible 303-token tokenizer, 512-token context, 185,000 text occurrences, zero context overflows. No model training.
+4. Inventoried the local repository, two historical coordinator copies, separate trainers, observation engine and services. The worktree contained uncommitted changes; preserved them. Packaged nine actual source files with a verified archive.
+5. Installed consolidation v0.1.4: shared execution lock for terminal and domain trainers, preserved local locks and coordinator scheduling; 12/12 coordinator/domain regression tests passed. Independent terminal timer remained inactive.
+6. Attempted unified integration v0.1.5 through v0.1.7; stopped at manifest path/format checks. Corrected legitimate project-contained paths, exact coordinator systemd-unit allowlist and branded comment handling without accepting directory escapes or unverified source changes.
+7. Installed unified integration v0.1.8 (coordinator v0.1.5): corpus and tokenizer checks repeated, language candidate registered, streaming input adapter installed, native continuation CLI run path joined the shared lock, and 6/6 coordinator regressions passed. Historical recovery discovery returned zero candidates; zero language records were admitted. Arbitrary direct model API calls remain outside proven lock coverage.
+
+### 2026-11-24 — Native language Transformer and integrity reconciliation
+
+1. Installed and qualified CPU PyTorch 2.9.1+debian on Kubuntu. No external pretrained LLM was introduced.
+2. Installed native language encoder v0.1.0 inside the existing bci_neural package: 682,356 parameters, four Transformer layers, four attention heads per layer, 128-dimensional embeddings, 512-token context and ten supervised outputs. Existing tokenizer and behavioral model source retained.
+3. Passed engineering checks for head dimensions, full context, padding invariance, pair symmetry, fusion shape, invalid input rejection, missing-label masking and finite fixture gradients. Ran eight corpus forward-pass fixtures without fitting. No language checkpoint was created.
+4. Detected two pre-existing checksum mismatches in qualification.py and test_enterprise.py. Preserved both files; compared their actual digests with the published feature/orbit11-native-continuous-learning component manifest. Both matched exactly (2e1c03fc67fac4847c719cb9694c9749cfd1e1e72d7e09cd1ef59e538b040eb5 and aae05eef7ef66e024362ad22a8fe84b029ca8bec04e55a4d382b7ede2b7c1ca3).
+5. Applied targeted manifest reconciliation v0.1.0: updated the affected root and neural checksum references, verified both complete manifests and isolated regressions. Source files unchanged; historical SOURCE-SHA256SUMS snapshot not regenerated.
+6. Prepared a language supervision review covering 120,000 training records, 1,759 training templates, 73 priority examples and 126 observed label values. Proposed a 300-example independent holdout; it is not yet populated. Independent review and training authorization remain pending.
+
+### 2026-11-24 — Phase 05 handoff to Codex
+
+1. Prepared a local Codex development brief to extend the existing package and coordinator, implement the multi-task training loop and checkpoint management, and close unsupported training-lock entry points. Codex execution or completion has not yet been verified.
+2. Proposed CPU FP32 research training with AdamW, early stopping, validation-selected checkpoints and throughput benchmarking. Training must begin if and only if scope, integrity, admission, authorization and required qualification gates pass.
+3. Target architecture preserves numerical anomaly detection and predictive MLPs alongside the native language Transformer; the initial 131-dimensional concatenation interface is engineering-only. Learned fusion, contextual reasoning and independent generalization are subsequent qualification objectives.
+4. After Stage 8 production qualification, audit the actual deployed version and identify obsolete files through dependency/runtime evidence, a reviewed deletion manifest, verified recovery backup and post-cleanup qualification. No premature deletion.
+
+**Weekly disposition:** engineering integration and targeted integrity repair PASS in the reported local scope. Historical corpus recovery, language admission (zero authorized records), real-world holdout, completed training loop/dispatch, trained language checkpoint, learned fusion, complete lock coverage and production promotion HOLD. Do not interpret local installation or fixture tests as release certification.
+
 ## Repository development history
 
 | UTC date | Activity | Recorded state |
