@@ -61,10 +61,12 @@ Early research and engineering results include:
 - Enterprise software simulations involving 200 logical endpoints and 16,000 synthetic observations.
 - 158 passing tests in the reported enterprise software-fixture qualification.
 - Native training infrastructure with resumable checkpoints, centralized coordination, and hash-bound admission.
+- First exploratory language-training run completed: four epochs on 2,000 records, with runtime-verification macro-F1 of 85.8% on development validation.
+- Separate EnterpriseLab Docker qualification reported PASS through 200 actors, with 9,267 service transactions and 50,569 telemetry events at the largest tier.
 
 ORBIT11 remains under active research and qualification. These engineering milestones establish the foundation for further development, not a claim of production readiness.
 
-The 200-endpoint figures describe a synthetic software fixture, not 200 verified running Docker containers. The full container experiment remains on HOLD. The language encoder's corpus fitting has not run, independent admission remains on HOLD, and learned neural-agentic integration is not yet qualified. See [Enterprise Benchmarks & Validation](benchmarks/README.md) and the [project overview](README.md) for the evidence boundaries.
+The earlier 200-endpoint figures describe a synthetic software fixture, not a verified ORBIT11 Docker deployment. A separate BCI-EnterpriseLab Docker workload test subsequently reported PASS through 200 actors. The language encoder has completed its first four-epoch exploratory research run; independent qualification, learned neural-agentic integration and production remain on HOLD. See [Enterprise Benchmarks & Validation](benchmarks/README.md) and the [project overview](README.md) for the evidence boundaries.
 
 ## The Commercial Opportunity
 

@@ -63,10 +63,12 @@ Early research and engineering results include:
 - Enterprise software simulations involving 200 logical endpoints and 16,000 synthetic observations.
 - 158 passing tests in the reported enterprise software-fixture qualification.
 - Native training infrastructure with resumable checkpoints, centralized coordination, and hash-bound admission.
+- First exploratory language-training run completed: four epochs on 2,000 records, with runtime-verification macro-F1 of 85.8% on development validation.
+- Separate EnterpriseLab Docker qualification reported PASS through 200 actors, with 9,267 service transactions and 50,569 telemetry events at the largest tier.
 
 ORBIT11 remains under active research and qualification. These engineering milestones establish the foundation for further development, not a claim of production readiness.
 
-The 200-endpoint figures describe a synthetic software fixture, not 200 verified running Docker containers. The full container experiment remains on HOLD. The language encoder's corpus fitting has not run, independent admission remains on HOLD, and learned neural-agentic integration is not yet qualified. See [Enterprise Benchmarks & Validation](benchmarks/README.md) and the [project overview](#project-overview) for the evidence boundaries.
+The earlier 200-endpoint figures describe a synthetic software fixture, not a verified ORBIT11 Docker deployment. A separate BCI-EnterpriseLab Docker workload test subsequently reported PASS through 200 actors. The language encoder has completed its first four-epoch exploratory research run; independent qualification, learned neural-agentic integration and production remain on HOLD. See [Enterprise Benchmarks & Validation](benchmarks/README.md) and the [project overview](#project-overview) for the evidence boundaries.
 
 ### The Commercial Opportunity
 
@@ -113,25 +115,22 @@ The architecture is domain-specialized: it is designed for computing environment
 | Qualified continual learning | Control training admission, evaluation and checkpoint promotion |
 | Evidence integrity | Preserve provenance, uncertainty and reviewable decisions |
 
-## Development status
+## Development status | November 24, 2026
 
-**November 24, 2026 — Engineering PASS · Research admission HOLD · Corpus fitting NOT_RUN · Production HOLD**
+**Exploratory language training COMPLETE · Separate EnterpriseLab Docker qualification PASS (reported) · Production HOLD**
 
-The native language encoder and its training infrastructure have been implemented in the local development environment. The operator reports that the latest research review packet is integrity-verified and ready for independent review.
-
-| Milestone | Reported status |
+| Milestone | Reported result |
 |---|---|
-| Native neural and enterprise regressions | 41 passed |
-| Learning coordinator regressions | 7 passed |
-| Research training / validation candidates | 2,000 / 400 prepared |
-| Holdout candidates | 304 prepared; 0 of 300 required accepted |
-| Independent supervision and permissions | Pending |
-| Language fitting authorization | Inactive |
-| Learned neural-agentic integration | Not qualified |
+| [Phase 07 language training](benchmarks/learning/PHASE-07-2026-11-24.md) | 2,000 training / 400 development-validation records; four epochs; epoch 3 selected |
+| Runtime verification | 85.8% macro-F1 vs 80.1% lexical baseline |
+| Semantic category | 64.6% macro-F1 vs 92.9% lexical baseline |
+| Ambiguity | 31.5% macro-F1; majority-class collapse |
+| [EnterpriseLab Group II](benchmarks/docker/ENTERPRISELAB-GROUP-II.md) | Actual Docker tiers through 200 actors; 9,267 transactions; 50,569 telemetry events; zero reported drops or duplicates |
+| Phase 07.2 | Proposed controlled improvements; no candidate fitting reported |
+| Independent holdout and frozen test | Sealed; not evaluated |
+| Qualified neural-agentic integration and production | HOLD |
 
-Next milestone: independent data review, resource acceptance and explicit research authorization, followed by bounded fitting and evaluation. These are operator-reported local engineering results, not independently reproduced public CI results. Live service operation and production readiness remain unverified.
-
-Detailed earlier updates are preserved in the [Developer's Log](DEVELOPERS_LOG.md) and [technical reference snapshot](TECHNICAL-OVERVIEW.md).
+These are local operator-reported results, not independently replicated public CI or production benchmarks. The Docker workload qualification is distinct from ORBIT11 inference or model-learning qualification. See the linked reports for limitations. Earlier engineering updates remain in the [Developer's Log](DEVELOPERS_LOG.md) and [technical reference snapshot](TECHNICAL-OVERVIEW.md).
 
 ## Who ORBIT11 is for
 
@@ -180,7 +179,7 @@ Dashed connections represent proposed qualified integration, not verified live i
 
 The language encoder uses four Transformer layers, a 303-token reversible vocabulary, a 512-token context and ten supervised outputs. Its 128-dimensional representation can be concatenated with the numerical model's three-dimensional latent representation. Learned fusion is not yet qualified.
 
-The 150,000-record synthetic language corpus is divided into 120,000 training, 15,000 validation and 15,000 test records. Corpus fitting remains on hold. Parameter counts describe architecture, not trained capability. ORBIT11 is neither a decentralized agent swarm nor a generative LLM, and its design does not require an external pretrained LLM.
+The 150,000-record synthetic language corpus is divided into 120,000 training, 15,000 validation and 15,000 test records. A scoped 2,000-record exploratory fitting run has completed; full qualified training remains on hold. Parameter counts describe architecture, not trained capability. ORBIT11 is neither a decentralized agent swarm nor a generative LLM, and its design does not require an external pretrained LLM.
 
 ### Agentic intelligence
 
@@ -208,16 +207,18 @@ These are functional divisions, not independently trained autonomous agents.
 | [Enterprise-200](benchmarks/docker/ENTERPRISE-200.md) | 200 logical endpoints; 16,000 synthetic observations; five behavioral families |
 | [Adaptive Investigator](benchmarks/docker/ADAPTIVE-INVESTIGATOR.md) | Logical endpoint scenarios at 50–200 scale |
 | [Regression testing](benchmarks/regression/2026-11-24.md) | 158 historical software-fixture tests passed; 48 Phase 05 regressions passed |
-| Actual 200-container experiment | HOLD — zero containers launched in documented sandbox attempts |
-| Runtime performance and resource consumption | Representative measurements pending |
+| [Phase 07 exploratory language evaluation](benchmarks/learning/PHASE-07-2026-11-24.md) | Four epochs; four heads outperform lexical baseline, five trail it, one ties |
+| [EnterpriseLab Group II actual Docker qualification](benchmarks/docker/ENTERPRISELAB-GROUP-II.md) | Six actor tiers passed; 200-actor run reported 20.20 seconds |
+| Earlier ORBIT11 200-container experiment | Historical HOLD — zero launched in documented sandbox attempts |
+| Integrated ORBIT11 runtime performance | Representative measurements pending |
 
 These are engineering and synthetic-fixture results, not production performance claims. See the [benchmark portfolio](benchmarks/README.md) for measurements, methods and limitations.
 
 ## Research roadmap
 
-1. Independently review supervision, holdout isolation, permissions and resource evidence.
-2. Authorize and run bounded native language training.
-3. Evaluate all ten outputs and behavioral regressions.
+1. Preserve the completed exploratory language baseline and approved supervision evidence.
+2. Conduct separately authorized controlled improvements, emphasizing semantic category and ambiguity.
+3. Complete independent holdout, permission, and model qualification before any promotion.
 4. Qualify the integration of neural inference with agentic investigation.
 5. Complete independent operational evaluation before production promotion.
 

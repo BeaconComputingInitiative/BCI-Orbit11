@@ -9,6 +9,8 @@ Public evidence summaries for enterprise IT decision-makers, AIOps teams, infras
 
 | Report | Scope | Disposition |
 |---|---|---|
+| [Phase 07 language learning](learning/PHASE-07-2026-11-24.md) | 2,000 training records, 400 development-validation records, four epochs | EXPLORATORY_COMPLETE / EXPLORATORY_UNQUALIFIED |
+| [EnterpriseLab Group II](docker/ENTERPRISELAB-GROUP-II.md) | Actual Docker workload tiers through 200 actors; 50,569 telemetry events at largest tier | Reported workload qualification PASS; ORBIT11 integration not qualified |
 | [Enterprise-200](docker/ENTERPRISE-200.md) | 200 logical identities, 16,000 synthetic observations in an in-process software fixture | Fixture PASS; full Docker experiment HOLD, zero containers launched in documented sandbox attempts |
 | [Adaptive Investigator lab](docker/ADAPTIVE-INVESTIGATOR.md) | 50–200 logical endpoint challenge | Reported synthetic artifacts; individual runtime evidence incomplete |
 | [Regression suites](regression/2026-11-24.md) | Historical and current engineering tests | Reported PASS in specified scopes |

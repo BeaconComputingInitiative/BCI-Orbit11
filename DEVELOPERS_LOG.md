@@ -11,6 +11,15 @@
 
 This document tracks HOW ORBIT11 should be developed, and WHAT was actually completed. A documented procedure is not evidence that an operation was performed. Record a PASS only when the exact artifact and test report prove that the stated gates passed.
 
+## 2026-11-24 Pacific — Native language learning and EnterpriseLab Group II
+
+- **Phase 06:** reported engineering, corpus and checkpoint-recovery checks; 54 accepted original supervision corrections and five runtime correction groups covering 858 input sides across 720 records. All 53 shared train/validation forms and 16 flagged holdout cases adjudicated for evaluation limitations. Independent holdout review remains pending.
+- **Phase 07:** completed the first separately authorized exploratory language fitting run (2,000 training records, 400 development-validation records, four epochs). Epoch 3 selected at validation loss 0.5770; epoch 4 rose to 0.5887. All ten outputs improved over untrained macro-F1; four beat the lexical baseline. Runtime verification 85.8% macro-F1; semantic category 64.6%; relation 69.5%; ambiguity 31.5%. Four exploratory checkpoints reportedly verified. Independent holdout and frozen test were not evaluated.
+- **Phase 07.2:** diagnosis found majority-class ambiguity prediction and semantic-category form sensitivity. Controlled intervention runs proposed; latest reported fitting status HOLD pending expanded permission and authorization. Original checkpoints preserved.
+- **BCI-EnterpriseLab Group II:** separate laboratory installed with 1,574-file integrity manifest reported verified, 14/14 regression passes and ten profiles. Actual Docker actor tiers 1/10/25/50/100/200 reportedly passed. At 200 actors: 9,267 service transactions, 50,569 telemetry events, zero reported drops/duplicates, 20.20 seconds Docker versus 19.64 seconds process mode; recovery and cleanup passed. Four startup health-probe timeouts cleared before teardown. Account provisioning, paused scenario clocks and network impairment remain open. No ORBIT11 integration qualification is claimed.
+
+Evidence: [Phase 07 research report](benchmarks/learning/PHASE-07-2026-11-24.md) · [EnterpriseLab Group II Docker report](benchmarks/docker/ENTERPRISELAB-GROUP-II.md). These are sanitized operator-reported findings; raw local artifacts and full runtime logs were not independently inspected for this publication. Production remains HOLD.
+
 ## 2026-11-24 UTC — Public presentation transition
 
 The current default-branch checkout is being converted into a documentation-only showcase at the project owner's request. The existing source history is retained; this change does not erase earlier commits or make existing public branches private. Local development and runtime files are outside the scope of this repository operation. Historical procedures below are archival context, not instructions to install or update from the documentation-only checkout. Do not pull this source-removal commit into an active development worktree without an independent backup and a separate source remote.
