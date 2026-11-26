@@ -2,13 +2,14 @@
 # Enterprise benchmarks and validation
 
 **Beacon Computing Initiative | Developer Seal: CJB-DEV-2026**  
-**Publication date:** 2026-11-24 UTC  
+**Latest update:** 2026-11-25 Pacific  
 **Maturity:** Research engineering; production HOLD
 
 Public evidence summaries for enterprise IT decision-makers, AIOps teams, infrastructure engineers, managed service providers, security operations and researchers. These documents do not distribute implementation source, images, weights, raw telemetry or private logs.
 
 | Report | Scope | Disposition |
 |---|---|---|
+| [Generation II reconstruction](learning/GENERATION-II-2026-11-25.md) | Local artifact recovery, encoder-decoder migration, expression contract, optimizer and admission fixtures | PASS_PROTOTYPE / TRAINING HOLD |
 | [Phase 07 language learning](learning/PHASE-07-2026-11-24.md) | 2,000 training records, 400 development-validation records, four epochs | EXPLORATORY_COMPLETE / EXPLORATORY_UNQUALIFIED |
 | [EnterpriseLab Group II](docker/ENTERPRISELAB-GROUP-II.md) | Actual Docker workload tiers through 200 actors; 50,569 telemetry events at largest tier | Reported workload qualification PASS; ORBIT11 integration not qualified |
 | [Enterprise-200](docker/ENTERPRISE-200.md) | 200 logical identities, 16,000 synthetic observations in an in-process software fixture | Fixture PASS; full Docker experiment HOLD, zero containers launched in documented sandbox attempts |

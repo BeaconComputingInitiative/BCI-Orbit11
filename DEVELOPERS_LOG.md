@@ -11,6 +11,17 @@
 
 This document tracks HOW ORBIT11 should be developed, and WHAT was actually completed. A documented procedure is not evidence that an operation was performed. Record a PASS only when the exact artifact and test report prove that the stated gates passed.
 
+## 2026-11-25 Pacific — Generation II architectural reconstruction
+
+- K01/K02: Candidate J and D checkpoints and four supporting artifacts verified; original corpus unavailable, local recovery snapshot preserved.
+- B01–B05: 1,223,587-parameter CPU-first encoder-decoder prototype, exact legacy migration and ten-head fixture parity; decoder untrained.
+- B06/B07: restricted typed IR and 293 derived staging tasks from 24 candidate specifications; 586 tokenizer round trips.
+- B08A: 10/10 artificial training-engine checks passed; exact fixture resumption; no actual model fitting.
+- B08B: 23 of 24 bounded Python candidates mechanically verified; interval-overlap quarantined for incomplete domain coverage. Independent admission 0/100,000.
+- Next: typed preconditions, grammar constraints, complete-program verification, multi-language admission, independent review and backup. Training and production remain HOLD.
+
+Evidence: [Generation II research report](benchmarks/learning/GENERATION-II-2026-11-25.md). Local reports are not independent replication; no private source, weights or datasets are published.
+
 ## 2026-11-24 Pacific — Native language learning and EnterpriseLab Group II
 
 - **Phase 06:** reported engineering, corpus and checkpoint-recovery checks; 54 accepted original supervision corrections and five runtime correction groups covering 858 input sides across 720 records. All 53 shared train/validation forms and 16 flagged holdout cases adjudicated for evaluation limitations. Independent holdout review remains pending.
