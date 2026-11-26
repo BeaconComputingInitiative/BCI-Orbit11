@@ -115,7 +115,17 @@ The architecture is domain-specialized: it is designed for computing environment
 | Qualified continual learning | Control training admission, evaluation and checkpoint promotion |
 | Evidence integrity | Preserve provenance, uncertainty and reviewable decisions |
 
-## Development status | November 24, 2026
+## Latest research update | November 25, 2026
+
+**Generation II prototype PASS · Candidate J/D preserved · Training and production HOLD**
+
+ORBIT11 has begun a controlled expansion from operational language classification toward contextual comprehension and expression construction. The isolated CPU-first prototype expands the 682,356-parameter language encoder to a 1,223,587-parameter encoder-decoder, with exact legacy-state migration and ten-head fixture parity reported. The new decoder is untrained.
+
+The restricted expression contract compiled 293 staging tasks from 24 candidate specifications; the subsequent admission audit mechanically verified 23 and quarantined one. Ten training-engine fixture tests passed. The target is 100,000 independently distinct knowledge entries, with **zero independently admitted to date**. No actual Generation II model fitting has occurred.
+
+[November 25 Generation II engineering evidence and limitations](benchmarks/learning/GENERATION-II-2026-11-25.md).
+
+## Historical development status | November 24, 2026
 
 **Exploratory language training COMPLETE · Separate EnterpriseLab Docker qualification PASS (reported) · Production HOLD**
 
@@ -179,7 +189,7 @@ Dashed connections represent proposed qualified integration, not verified live i
 
 The language encoder uses four Transformer layers, a 303-token reversible vocabulary, a 512-token context and ten supervised outputs. Its 128-dimensional representation can be concatenated with the numerical model's three-dimensional latent representation. Learned fusion is not yet qualified.
 
-The 150,000-record synthetic language corpus is divided into 120,000 training, 15,000 validation and 15,000 test records. A scoped 2,000-record exploratory fitting run has completed; full qualified training remains on hold. Parameter counts describe architecture, not trained capability. ORBIT11 is neither a decentralized agent swarm nor a generative LLM, and its design does not require an external pretrained LLM.
+The 150,000-record synthetic language corpus is divided into 120,000 training, 15,000 validation and 15,000 test records. A scoped 2,000-record exploratory fitting run has completed; full qualified training remains on hold. Parameter counts describe architecture, not trained capability. The original encoder is not a generative LLM or decentralized agent swarm; a separate Generation II research prototype adds an untrained decoder. Neither design requires an external pretrained LLM.
 
 ### Agentic intelligence
 
