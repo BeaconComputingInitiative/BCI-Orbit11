@@ -1,0 +1,3020 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0011",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0011-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCI-Orbit11",
+  "snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "CHANGELOG.md",
+      "kind": "changelog",
+      "sha256": "43fb76f588c5e842f0f4a030cefa70d2f7e31a6ac4df26c170bc4e64b23c6c44"
+    },
+    {
+      "path": "DEVELOPERS_LOG.md",
+      "kind": "developer_log",
+      "sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4"
+    },
+    {
+      "path": "docs/specification/CHANGELOG.md",
+      "kind": "changelog",
+      "sha256": "d2690b2c8a148c12bd1c1c2ac4e4eee047667bb6db38c77a7c445b4739fde4fd"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 63,
+    "unresolved_original_creation_dates": 63,
+    "alignment_counts": {
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 3,
+      "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG": 47,
+      "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP": 13
+    }
+  },
+  "documents": [
+    {
+      "path": "CHANGELOG.md",
+      "project_number": "P0011",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "43fb76f588c5e842f0f4a030cefa70d2f7e31a6ac4df26c170bc4e64b23c6c44",
+      "bytes": 2582,
+      "github_blob_sha": "bf777f9ffed565aa3ccdb7bd8c1e5745032b453a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "8af02cd486aaa21bf0c7043932a2791fd832606f",
+          "author_date": "2026-11-22T03:53:11Z",
+          "committer_date": "2026-11-22T03:53:11Z",
+          "subject": "feat: ORBIT11 adaptive read-only investigator v0.1.0"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "project_number": "P0011",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "60bca0f11d0b6641174e5384c6ddba31285bed0782fc187292edbb148392bcdc",
+      "bytes": 2566,
+      "github_blob_sha": "f4290c29463b55ee0beae72f536e01a010599f97",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "DEVELOPERS_LOG.md",
+      "project_number": "P0011",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+      "bytes": 24519,
+      "github_blob_sha": "0ac633f82bf8de1caa4fb90b374aa3c635b4f7ac",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e0f040316d448ed700fbc926c882631a6df6e216",
+          "author_date": "2026-11-26T01:26:20Z",
+          "committer_date": "2026-11-26T01:26:20Z",
+          "subject": "docs: publish November 25 Generation II research progress"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "a2ebf41748bb8aa21dbcacbf6d6b8e2940fc8878",
+          "author_date": "2026-11-14T01:39:18Z",
+          "committer_date": "2026-11-14T01:39:18Z",
+          "subject": "docs: add Developers Log and guarded 5:1 workflow"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "project_number": "P0011",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d939bce6c96d2a7df54bb1360a6a35a02c667b40b60bdfdc793417887b35ed68",
+      "bytes": 1918,
+      "github_blob_sha": "21c6b50a109290d9b3dc607134644e2470fcb160",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "LEGAL.md",
+      "project_number": "P0011",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "14c0e5f61fabd075210fb4fb2bd0944c26b84d8b83878ba1c9a47e6442f3696e",
+      "bytes": 1012,
+      "github_blob_sha": "bc4c02194d274c333169a4fb9b3b56df1ea15831",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "PITCH.md",
+      "project_number": "P0011",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d924dea2d1eedff8b7dbe6fefb5e442127e27a59b904abf1b4608f494df897e3",
+      "bytes": 6496,
+      "github_blob_sha": "7e9aa6d173f42b052f6a160dda9913f2a92fe3a2",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "d2952508d937e010170197db294df48bee031275",
+          "author_date": "2026-11-27T00:27:38Z",
+          "committer_date": "2026-11-27T00:27:38Z",
+          "subject": "Brand ORBIT11 as Septaneural Agentic Architecture; refresh documentation hashes"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "414dd03c1f3a66d887724de4e03a116655aaedcd",
+          "author_date": "2026-11-24T22:47:16Z",
+          "committer_date": "2026-11-24T22:47:16Z",
+          "subject": "docs: publish ORBIT11 enterprise commercial pitch (#15)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0011",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4d2ac3cdefbd70b7314e899ae9a98661d907f7185812971217a16a6fc103ee07",
+      "bytes": 17650,
+      "github_blob_sha": "8407f3c5ad41614064d6708e5583b5977b40c4dc",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "d2952508d937e010170197db294df48bee031275",
+          "author_date": "2026-11-27T00:27:38Z",
+          "committer_date": "2026-11-27T00:27:38Z",
+          "subject": "Brand ORBIT11 as Septaneural Agentic Architecture; refresh documentation hashes"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "5d011736cb4980ba724bafb3db90b013dc953014",
+          "author_date": "2026-11-14T01:11:52Z",
+          "committer_date": "2026-11-14T01:11:52Z",
+          "subject": "Initial commit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          },
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 227,
+            "excerpt": "1. Re-established the Kubuntu development baseline at main commit `8af02cd486aaa21bf0c7043932a2791fd832606f`; used a separate detached Docker lab worktree at `85b6b3e` for native continuous-learning work.",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "project_number": "P0011",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "7f1867c705185aa2db280bdfb75639aae04391d6ea0d9d9ef9f0d06bdc7bbc46",
+      "bytes": 3929,
+      "github_blob_sha": "4240a8ed207dea1caf00df4e557427faea31c489",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "TECHNICAL-OVERVIEW.md",
+      "project_number": "P0011",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "61c667f558997aa37fa347921d82e932e6b698b239e379851511d699dd3c6134",
+      "bytes": 20940,
+      "github_blob_sha": "7aea760ffd16c3de3200106fb4843fe61107c464",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "282fe88cbdb7cd313cdc4fe60f7699c30cab4a8a",
+          "author_date": "2026-11-24T22:50:36Z",
+          "committer_date": "2026-11-24T22:50:36Z",
+          "subject": "docs: streamline public ORBIT11 product overview (#17)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "282fe88cbdb7cd313cdc4fe60f7699c30cab4a8a",
+          "author_date": "2026-11-24T22:50:36Z",
+          "committer_date": "2026-11-24T22:50:36Z",
+          "subject": "docs: streamline public ORBIT11 product overview (#17)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/README.md",
+      "project_number": "P0011",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "342355f10a7d3a2f6e99cc2248ecd1d7fafcf5b8050107df58a82f0332bea566",
+      "bytes": 2459,
+      "github_blob_sha": "cdf50b4a10d1b3b610f31711d5d986e87b79ea9a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e0f040316d448ed700fbc926c882631a6df6e216",
+          "author_date": "2026-11-26T01:26:20Z",
+          "committer_date": "2026-11-26T01:26:20Z",
+          "subject": "docs: publish November 25 Generation II research progress"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/docker/ADAPTIVE-INVESTIGATOR.md",
+      "project_number": "P0011",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "fff3c347231e2fc64852abbf58c13eafda1b082790ac73afba76cb91e94fb382",
+      "bytes": 1818,
+      "github_blob_sha": "5b3f3057f870a84bf770d177d6e0c0fb8d04cc72",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/docker/ENTERPRISE-200.md",
+      "project_number": "P0011",
+      "document_number": "D000018",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000018-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b10bae20b95683715dad9bc43e31b165990812801c63f66bb1637431795cc65c",
+      "bytes": 3605,
+      "github_blob_sha": "af3dfd8c45754a94b5dc102d5ee6ef4ffe57a4e8",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Experiment date:** 2026-11-23 UTC  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/docker/ENTERPRISELAB-GROUP-II.md",
+      "project_number": "P0011",
+      "document_number": "D000019",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000019-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b18c09265e4cc4399b041ded09518be03c7b44968e65160b8d847fcd81939046",
+      "bytes": 2514,
+      "github_blob_sha": "a4ca5bf8ce16d43ecbb3f760f1785700288b91c9",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 6,
+          "text": "**Session date:** November 24, 2026 (Pacific time; November 25 UTC)  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "504237f268b05fca02ee26cd37b34d2f4d445e9d",
+          "author_date": "2026-11-25T00:34:24Z",
+          "committer_date": "2026-11-25T00:34:24Z",
+          "subject": "docs: publish Phase 07 learning and EnterpriseLab Docker qualification (#20)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "504237f268b05fca02ee26cd37b34d2f4d445e9d",
+          "author_date": "2026-11-25T00:34:24Z",
+          "committer_date": "2026-11-25T00:34:24Z",
+          "subject": "docs: publish Phase 07 learning and EnterpriseLab Docker qualification (#20)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 32,
+            "excerpt": "Evidence: [Phase 07 research report](benchmarks/learning/PHASE-07-2026-11-24.md) \u00b7 [EnterpriseLab Group II Docker report](benchmarks/docker/ENTERPRISELAB-GROUP-II.md). These are sanitized operator-reported findings; raw local artifacts and full runtime logs were not independently inspected for this publication. Production remains HOLD.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/docker/METHODOLOGY.md",
+      "project_number": "P0011",
+      "document_number": "D000020",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000020-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d64f0d6920d8c31f958cb81d2c56b5a2d722a3864449e1e016111854a300b840",
+      "bytes": 2217,
+      "github_blob_sha": "e56b9b6072f6d49e780e5269e853afa00a635373",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/learning/GENERATION-II-2026-11-25.md",
+      "project_number": "P0011",
+      "document_number": "D000021",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000021-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "dd1e4ae5edddd73e304e1a0707432eaa1751b6ff5fe4439e8206b8bb2f1fc58e",
+      "bytes": 4686,
+      "github_blob_sha": "eb91c9f133add0b624c773bce0f93ac8990d5e49",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e0f040316d448ed700fbc926c882631a6df6e216",
+          "author_date": "2026-11-26T01:26:20Z",
+          "committer_date": "2026-11-26T01:26:20Z",
+          "subject": "docs: publish November 25 Generation II research progress"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e0f040316d448ed700fbc926c882631a6df6e216",
+          "author_date": "2026-11-26T01:26:20Z",
+          "committer_date": "2026-11-26T01:26:20Z",
+          "subject": "docs: publish November 25 Generation II research progress"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 23,
+            "excerpt": "Evidence: [Generation II research report](benchmarks/learning/GENERATION-II-2026-11-25.md). Local reports are not independent replication; no private source, weights or datasets are published.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/learning/PHASE-07-2026-11-24.md",
+      "project_number": "P0011",
+      "document_number": "D000022",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000022-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "88de924bd501f83a993ad86072e9afbd5dad8d199f13fb5c8a8056d8e1033937",
+      "bytes": 3695,
+      "github_blob_sha": "3aa026e674526d026eb43e0771262f96e413b7cf",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 6,
+          "text": "**Session date:** November 24, 2026 (Pacific time; UTC rollover possible)  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "504237f268b05fca02ee26cd37b34d2f4d445e9d",
+          "author_date": "2026-11-25T00:34:24Z",
+          "committer_date": "2026-11-25T00:34:24Z",
+          "subject": "docs: publish Phase 07 learning and EnterpriseLab Docker qualification (#20)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "504237f268b05fca02ee26cd37b34d2f4d445e9d",
+          "author_date": "2026-11-25T00:34:24Z",
+          "committer_date": "2026-11-25T00:34:24Z",
+          "subject": "docs: publish Phase 07 learning and EnterpriseLab Docker qualification (#20)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 32,
+            "excerpt": "Evidence: [Phase 07 research report](benchmarks/learning/PHASE-07-2026-11-24.md) \u00b7 [EnterpriseLab Group II Docker report](benchmarks/docker/ENTERPRISELAB-GROUP-II.md). These are sanitized operator-reported findings; raw local artifacts and full runtime logs were not independently inspected for this publication. Production remains HOLD.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "benchmarks/regression/2026-11-24.md",
+      "project_number": "P0011",
+      "document_number": "D000023",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000023-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4765dbe8b5b110b90ff619737ca3d661628e9ff8845f1b7701a845929ef47859",
+      "bytes": 1517,
+      "github_blob_sha": "60bb2e6ccc4f55cd6baaab598823dfb80c96ecd4",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ed4c2b6a7c1436cf308fcedcb5342e90498629da",
+          "author_date": "2026-11-24T22:27:18Z",
+          "committer_date": "2026-11-24T22:27:18Z",
+          "subject": "docs: publish sanitized enterprise benchmark and Docker qualification reports (#14)"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 32,
+            "excerpt": "Evidence: [Phase 07 research report](benchmarks/learning/PHASE-07-2026-11-24.md) \u00b7 [EnterpriseLab Group II Docker report](benchmarks/docker/ENTERPRISELAB-GROUP-II.md). These are sanitized operator-reported findings; raw local artifacts and full runtime logs were not independently inspected for this publication. Production remains HOLD.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/AGENTIC-INVESTIGATION.md",
+      "project_number": "P0011",
+      "document_number": "D000024",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000024-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "ba3761dc1133494c9797ed0fee2ae047cbc77ecdb5de982f77a63e0b3da37b21",
+      "bytes": 3494,
+      "github_blob_sha": "588ed15677d6bf1aabd0b83c227fb6a2282a23ec",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "8af02cd486aaa21bf0c7043932a2791fd832606f",
+          "author_date": "2026-11-22T03:53:11Z",
+          "committer_date": "2026-11-22T03:53:11Z",
+          "subject": "feat: ORBIT11 adaptive read-only investigator v0.1.0"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "8af02cd486aaa21bf0c7043932a2791fd832606f",
+          "author_date": "2026-11-22T03:53:11Z",
+          "committer_date": "2026-11-22T03:53:11Z",
+          "subject": "feat: ORBIT11 adaptive read-only investigator v0.1.0"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 227,
+            "excerpt": "1. Re-established the Kubuntu development baseline at main commit `8af02cd486aaa21bf0c7043932a2791fd832606f`; used a separate detached Docker lab worktree at `85b6b3e` for native continuous-learning work.",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "project_number": "P0011",
+      "document_number": "D000025",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000025-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "584d494b72622e0ae963d9f18a40e8c3ae7ca1cca108d24262694b379857d0c8",
+      "bytes": 5184,
+      "github_blob_sha": "171b7ffbe3556e9defe406940f0de371ac1a38ab",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/BASELINES.md",
+      "project_number": "P0011",
+      "document_number": "D000026",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000026-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "95a62374ff2a535e7c0016c714075ebcd772076a80aedd04e6430b2e028a6d40",
+      "bytes": 3122,
+      "github_blob_sha": "6cd53957511d84dcfb102cf314b656211b3d4ef5",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/CONTAINMENT.md",
+      "project_number": "P0011",
+      "document_number": "D000027",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000027-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "2702dd10c4d57a9d2d08a1d03edc85ac3ec794247aef4c87e076602a9be364ee",
+      "bytes": 2690,
+      "github_blob_sha": "891595258d4eb7a630e5f94383b3d863e6fa1d3c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DATA_LIFECYCLE.md",
+      "project_number": "P0011",
+      "document_number": "D000028",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000028-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "7257878b90dc8996904ece515b8de474ae26f2f31b7b86fa6b21c3af25a3fcf4",
+      "bytes": 3468,
+      "github_blob_sha": "cba4b5b578ae5a0aca23f4c1515bbdff871d5324",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DETECTION_AND_AI.md",
+      "project_number": "P0011",
+      "document_number": "D000029",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000029-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "cec1d844a6916e761b2ec0dd77729039c649102b5c5892373747cafd2c9ffdef",
+      "bytes": 3836,
+      "github_blob_sha": "4cda4bc469c34386cdffd4ce37b05091ec51713c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "project_number": "P0011",
+      "document_number": "D000030",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000030-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "39df9f68b0a81db65e49d431c00d4ce200c570a8a0bd8218a14240116eb14739",
+      "bytes": 3305,
+      "github_blob_sha": "b7845f64bce740d3b87a2586af69c6693f884d5b",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/GETTING-STARTED.md",
+      "project_number": "P0011",
+      "document_number": "D000031",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000031-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4affec15ed35a5a03b7aaa1d133d8b3539700f74d1f7dc6205d5cd7f7ef37649",
+      "bytes": 3845,
+      "github_blob_sha": "c2642bb6ff205d94012e2742c77fbb742a69fc2a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/INTEGRATIONS.md",
+      "project_number": "P0011",
+      "document_number": "D000032",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000032-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "efc3af52d73df5499ef31b672d28ab31276533171d75eac642b925c17e69817b",
+      "bytes": 2100,
+      "github_blob_sha": "0dc0de50f78a418857175776ee16e80ec80c8c81",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/MODEL-CARD.md",
+      "project_number": "P0011",
+      "document_number": "D000033",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000033-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "29d1088495f1d39dd768c38a34eaf146eb5084101c3885b82605247823b08ec2",
+      "bytes": 5934,
+      "github_blob_sha": "51cf7a54cf26487d8473315d8849fa8888a6e839",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "project_number": "P0011",
+      "document_number": "D000034",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000034-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d0f9a74e4d5fbbdd52522a715b8e4e1c0b6d48dc01d27b5ebcbd99e38b2e7687",
+      "bytes": 4916,
+      "github_blob_sha": "61ede47f919c8f638bacefe65507d17b9340d07a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "project_number": "P0011",
+      "document_number": "D000035",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000035-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "53f884b9d8cc73e49818ddeb9d3c3965d00bcbe78ae7a9b32bfc8cf79e098e20",
+      "bytes": 2065,
+      "github_blob_sha": "701d0b7e46e23e4297ddc84a9a58f11cad947783",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/REQUIREMENTS.md",
+      "project_number": "P0011",
+      "document_number": "D000036",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000036-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "238a3e18d571be3349f63fc18f851b2d3d397ac04f74bae36c72ccbe79fa5264",
+      "bytes": 4362,
+      "github_blob_sha": "26cccd0da13d10805945cdcc5d468be2b08f4d46",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "project_number": "P0011",
+      "document_number": "D000037",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000037-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "fe52ee4c3c9987b2abe5679141c11499217c609b32e52a8af7a500aca55327f5",
+      "bytes": 3324,
+      "github_blob_sha": "94f77aadd925ec868b7e360b0598dbd3104bd777",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/SATELLITE1-INGESTION.md",
+      "project_number": "P0011",
+      "document_number": "D000038",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000038-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "fe4ac513691c6d33fe552cdb011e772f03681fc4b96bdf95d67a93a25fff438c",
+      "bytes": 3208,
+      "github_blob_sha": "6de99efb93f995cdc9f9741165775013ba92f68f",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Engineering version:** `0.1.0-candidate`  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "bb783bc391f4598bc27a1429bbbc621c33ce5830",
+          "author_date": "2026-11-22T03:27:56Z",
+          "committer_date": "2026-11-22T03:27:56Z",
+          "subject": "feat: integrate SATELLITE1 quarantine intake and APOGEE/PARALLAX evidence-review bridge"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "bb783bc391f4598bc27a1429bbbc621c33ce5830",
+          "author_date": "2026-11-22T03:27:56Z",
+          "committer_date": "2026-11-22T03:27:56Z",
+          "subject": "feat: integrate SATELLITE1 quarantine intake and APOGEE/PARALLAX evidence-review bridge"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/TESTING.md",
+      "project_number": "P0011",
+      "document_number": "D000039",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000039-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "687af562f642b415c88dbb7decc52e88a550a5f177059c3258e7d23337b6a66d",
+      "bytes": 2716,
+      "github_blob_sha": "1422e99b2fec9ccfe8b1944f4e6cf707b9de439d",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/THREAT_MODEL.md",
+      "project_number": "P0011",
+      "document_number": "D000040",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000040-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5c467afcfa161e7fc3119547250c1eb96d62251c1bf8d6a194548719ef94cfb8",
+      "bytes": 3420,
+      "github_blob_sha": "afb3531fda7a23b45204eef954883a8ca3902ce3",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "project_number": "P0011",
+      "document_number": "D000041",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000041-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "109031bd20a3aa20f215a59544f08d0fe11f0eec007d64e85e67b887c285681a",
+      "bytes": 3265,
+      "github_blob_sha": "1b831df7b694d729b549db614239aa030ec1c346",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/VERIFY.md",
+      "project_number": "P0011",
+      "document_number": "D000042",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000042-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "91cf92c82b66e919a9a4abfcf252a3a095a8494410af6a031aedc1640cc747e7",
+      "bytes": 1322,
+      "github_blob_sha": "0d9c4258a7c67dced3c66079f282a31669b0a2c7",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/decisions/ADR-0001-scope.md",
+      "project_number": "P0011",
+      "document_number": "D000043",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000043-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6a864e63c8fcfc2c4f5683bee4a2ba8ba59c19d21e597ffa4063221e1d7ae48c",
+      "bytes": 1022,
+      "github_blob_sha": "35b661a353d67ab3987babd967b9cb7c13a42bc3",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/decisions/ADR-0002-approval-first.md",
+      "project_number": "P0011",
+      "document_number": "D000044",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000044-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "254745c932d6dedb3658b18c7951edee53607d786effb533404e6613371245b0",
+      "bytes": 979,
+      "github_blob_sha": "54547ced9baf0595e71de57e1c78df148202e3dc",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/decisions/ADR-0003-retention.md",
+      "project_number": "P0011",
+      "document_number": "D000045",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000045-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c1fa158359b86cbf21378e26b4a241e755b813b879496bd635f037b03e02f424",
+      "bytes": 933,
+      "github_blob_sha": "2d077705cf5304d75bdea5bda1ad996742114f5a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "baa4d9b8c360f62ae338fa89167b31fa51e1c90e",
+          "author_date": "2026-11-14T01:26:15Z",
+          "committer_date": "2026-11-14T01:26:15Z",
+          "subject": "docs: establish comprehensive ORBIT11 engineering handbook and security charter"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/decisions/ADR-0004-source-import.md",
+      "project_number": "P0011",
+      "document_number": "D000046",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000046-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "572ee80d330f7dd7cf660e17c5fb677526afd3304f9bf39ab37adaedd248fcfa",
+      "bytes": 2097,
+      "github_blob_sha": "dec86bd2dacb5eaa7f3babe333616dbe910d52c6",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/CHANGELOG.md",
+      "project_number": "P0011",
+      "document_number": "D000047",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000047-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d2690b2c8a148c12bd1c1c2ac4e4eee047667bb6db38c77a7c445b4739fde4fd",
+      "bytes": 998,
+      "github_blob_sha": "3aa21a395a1c2d61c053504288be5e6e328c6685",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "docs/specification/CONTRIBUTING.md",
+      "project_number": "P0011",
+      "document_number": "D000048",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000048-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "f0b77332b92af87a54e52878ef40f68b16dd78be9d415397d47081a4292824e0",
+      "bytes": 2023,
+      "github_blob_sha": "441826ca964cf85610e20aab2bbe196f269b5ea0",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 24,
+          "text": "Prefer small, self-contained changes. Recommended subjects: `docs:`, `feat:`, `fix:`, `test:`, `security:`, `build:`. Never commit passwords, API keys, real PCAPs, private messages, personal case records, model training dumps or unreviewed machine inventories."
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/GOVERNANCE.md",
+      "project_number": "P0011",
+      "document_number": "D000049",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000049-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d939bce6c96d2a7df54bb1360a6a35a02c667b40b60bdfdc793417887b35ed68",
+      "bytes": 1918,
+      "github_blob_sha": "21c6b50a109290d9b3dc607134644e2470fcb160",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/LEGAL.md",
+      "project_number": "P0011",
+      "document_number": "D000050",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000050-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "14c0e5f61fabd075210fb4fb2bd0944c26b84d8b83878ba1c9a47e6442f3696e",
+      "bytes": 1012,
+      "github_blob_sha": "bc4c02194d274c333169a4fb9b3b56df1ea15831",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/README.md",
+      "project_number": "P0011",
+      "document_number": "D000051",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000051-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "1ef5404b6cc4ccb946c3382077faf330a3df182a4e448fea70fefcbdb9429958",
+      "bytes": 11511,
+      "github_blob_sha": "4c59e50e6b38e30ada6e4048e46e74a7345e2c1c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/SECURITY.md",
+      "project_number": "P0011",
+      "document_number": "D000052",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000052-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "020811bba536cc1750f595f9a1c466e21dc5b6ebaad63e42548ed2b29d3b97dd",
+      "bytes": 1688,
+      "github_blob_sha": "1a8b1df6b2ec10d72f59d1e34d51f4794da5d80c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/ARCHITECTURE.md",
+      "project_number": "P0011",
+      "document_number": "D000053",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000053-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6b33f77cb2d116844ae48e6ed919f9cbaaa4075013fee58826fe82aea0efaf29",
+      "bytes": 5469,
+      "github_blob_sha": "d2a30211f51c8a379c6e0667186470d760e4f3d7",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "DEVELOPERS_LOG.md",
+            "log_sha256": "d34719a5f2089c8a84c011e98d22ea6c77c5aa85a5c84b359ef8c571bd57a3e4",
+            "log_kind": "developer_log",
+            "line": 42,
+            "excerpt": "Read README.md, docs/ARCHITECTURE.md, docs/MODEL-CARD.md, docs/GETTING-STARTED.md, docs/VALIDATION.md and docs/SOURCE-PROVENANCE.json before modifying code.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/BASELINES.md",
+      "project_number": "P0011",
+      "document_number": "D000054",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000054-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "95a62374ff2a535e7c0016c714075ebcd772076a80aedd04e6430b2e028a6d40",
+      "bytes": 3122,
+      "github_blob_sha": "6cd53957511d84dcfb102cf314b656211b3d4ef5",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/CONTAINMENT.md",
+      "project_number": "P0011",
+      "document_number": "D000055",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000055-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "2702dd10c4d57a9d2d08a1d03edc85ac3ec794247aef4c87e076602a9be364ee",
+      "bytes": 2690,
+      "github_blob_sha": "891595258d4eb7a630e5f94383b3d863e6fa1d3c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/DATA_LIFECYCLE.md",
+      "project_number": "P0011",
+      "document_number": "D000056",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000056-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "7257878b90dc8996904ece515b8de474ae26f2f31b7b86fa6b21c3af25a3fcf4",
+      "bytes": 3468,
+      "github_blob_sha": "cba4b5b578ae5a0aca23f4c1515bbdff871d5324",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/DETECTION_AND_AI.md",
+      "project_number": "P0011",
+      "document_number": "D000057",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000057-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "cec1d844a6916e761b2ec0dd77729039c649102b5c5892373747cafd2c9ffdef",
+      "bytes": 3836,
+      "github_blob_sha": "4cda4bc469c34386cdffd4ce37b05091ec51713c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/DEVELOPMENT.md",
+      "project_number": "P0011",
+      "document_number": "D000058",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000058-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "39df9f68b0a81db65e49d431c00d4ce200c570a8a0bd8218a14240116eb14739",
+      "bytes": 3305,
+      "github_blob_sha": "b7845f64bce740d3b87a2586af69c6693f884d5b",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/INTEGRATIONS.md",
+      "project_number": "P0011",
+      "document_number": "D000059",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000059-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "efc3af52d73df5499ef31b672d28ab31276533171d75eac642b925c17e69817b",
+      "bytes": 2100,
+      "github_blob_sha": "0dc0de50f78a418857175776ee16e80ec80c8c81",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/OPERATIONS.md",
+      "project_number": "P0011",
+      "document_number": "D000060",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000060-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "bb4652609600c1e380663e2072435885cbc3cae6689f9d9e98d3438052b649dc",
+      "bytes": 3439,
+      "github_blob_sha": "d634b92d37aaaaa0b0cdc3b7fc5c124f4649eb9c",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/RELEASE.md",
+      "project_number": "P0011",
+      "document_number": "D000061",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000061-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "53f884b9d8cc73e49818ddeb9d3c3965d00bcbe78ae7a9b32bfc8cf79e098e20",
+      "bytes": 2065,
+      "github_blob_sha": "701d0b7e46e23e4297ddc84a9a58f11cad947783",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/REQUIREMENTS.md",
+      "project_number": "P0011",
+      "document_number": "D000062",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000062-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "238a3e18d571be3349f63fc18f851b2d3d397ac04f74bae36c72ccbe79fa5264",
+      "bytes": 4362,
+      "github_blob_sha": "26cccd0da13d10805945cdcc5d468be2b08f4d46",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/ROADMAP.md",
+      "project_number": "P0011",
+      "document_number": "D000063",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000063-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "34a1bbdf5fb2da265feee9451111a3d97ad45eacfd55fd0c5b9de4284fc8ede7",
+      "bytes": 2629,
+      "github_blob_sha": "e50f525f0ebc16acaffb7a51e05443a300860e96",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/TESTING.md",
+      "project_number": "P0011",
+      "document_number": "D000064",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000064-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "687af562f642b415c88dbb7decc52e88a550a5f177059c3258e7d23337b6a66d",
+      "bytes": 2716,
+      "github_blob_sha": "1422e99b2fec9ccfe8b1944f4e6cf707b9de439d",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/THREAT_MODEL.md",
+      "project_number": "P0011",
+      "document_number": "D000065",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000065-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5c467afcfa161e7fc3119547250c1eb96d62251c1bf8d6a194548719ef94cfb8",
+      "bytes": 3420,
+      "github_blob_sha": "afb3531fda7a23b45204eef954883a8ca3902ce3",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/VERIFY.md",
+      "project_number": "P0011",
+      "document_number": "D000066",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000066-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "91cf92c82b66e919a9a4abfcf252a3a095a8494410af6a031aedc1640cc747e7",
+      "bytes": 1322,
+      "github_blob_sha": "0d9c4258a7c67dced3c66079f282a31669b0a2c7",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/decisions/ADR-0001-scope.md",
+      "project_number": "P0011",
+      "document_number": "D000067",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000067-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6a864e63c8fcfc2c4f5683bee4a2ba8ba59c19d21e597ffa4063221e1d7ae48c",
+      "bytes": 1022,
+      "github_blob_sha": "35b661a353d67ab3987babd967b9cb7c13a42bc3",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/decisions/ADR-0002-approval-first.md",
+      "project_number": "P0011",
+      "document_number": "D000068",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000068-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "254745c932d6dedb3658b18c7951edee53607d786effb533404e6613371245b0",
+      "bytes": 979,
+      "github_blob_sha": "54547ced9baf0595e71de57e1c78df148202e3dc",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/specification/docs/decisions/ADR-0003-retention.md",
+      "project_number": "P0011",
+      "document_number": "D000069",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0011-D000069-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c1fa158359b86cbf21378e26b4a241e755b813b879496bd635f037b03e02f424",
+      "bytes": 933,
+      "github_blob_sha": "2d077705cf5304d75bdea5bda1ad996742114f5a",
+      "source_snapshot_commit": "d2952508d937e010170197db294df48bee031275",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ef93d342b19ef2bbc4e5363ad2447cc30fcb6bdf",
+          "author_date": "2026-11-14T01:28:58Z",
+          "committer_date": "2026-11-14T01:28:58Z",
+          "subject": "Integrate qualified Orbital sources and preserve original design specifications"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    }
+  ]
+}
