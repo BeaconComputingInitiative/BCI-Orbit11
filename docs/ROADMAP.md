@@ -1,3 +1,14 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
+# Current research roadmap — December 2026
+
+1. Preserve and qualify the unified baseline and checkpoint lineage.
+2. Qualify individual abilities and dynamic composition, including contradiction and unknown handling.
+3. Train and independently evaluate native language generation without silently substituting external models.
+4. Qualify knowledge/memory and learning/feedback state loops.
+5. Qualify execution adapters and authorization, recovery and rollback; production remains HOLD.
+
+> **Historical boundary (2026-12-13):** The material below describes earlier cyber-defense research and implementation contracts. It is retained for provenance, not the current ORBIT11 architecture. See [Unified Modular Intelligence](../README.md) for the current direction.
+
 # BCI-Orbit11 roadmap
 
 BEACON COMPUTING INITIATIVE · Developer Seal: CJB-DEV-2026

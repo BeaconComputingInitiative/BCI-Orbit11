@@ -1,3 +1,6 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
+> **Historical boundary (2026-12-13):** The material below describes earlier cyber-defense research and implementation contracts. It is retained for provenance, not the current ORBIT11 architecture. See [Unified Modular Intelligence](../README.md) for the current direction.
+
 # BCI-Orbit11 model card
 
 BEACON COMPUTING INITIATIVE · Developer Seal: CJB-DEV-2026
