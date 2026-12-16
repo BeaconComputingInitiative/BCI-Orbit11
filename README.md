@@ -1,8 +1,8 @@
 <!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 -->
-# ORBIT11 — Unified Modular Intelligence
+# ORBIT11 — Foundational AI Research Archive
 
 **Beacon Computing Initiative · Chance Joaquin Boone · CJB-DEV-2026-12**  
-**Architecture direction: December 2026 · Research and qualification · Production HOLD**
+**P0011 · Enterprise research preservation · Production HOLD**
 
 ORBIT11 is BCI's proprietary foundational intelligence architecture, designed around composable cognitive abilities, contextual reasoning, adaptive learning, evidence verification and governed execution across specialized intelligence applications.
 
@@ -36,15 +36,17 @@ The diagram is the target architecture, not an assertion that the complete runti
 
 The [December 11 engineering record](docs/devlogs/ORBIT11-DevLog-2026-12-11.md) reports recovery of Candidate J and the 1,223,587-parameter encoder-decoder prototype, strict checkpoint loading and identity checks. It does not establish qualified conversation. The [Chronos documentation](https://github.com/BeaconComputingInitiative/BCI-Chronos) reports subsequent native decoder training but failed behavioral evaluation. Neither result establishes production readiness. Historical benchmark results remain scoped to their original fixtures.
 
-## Applications and portfolio
+## Research succession and enterprise preservation
 
-ORBIT11 is intended as a standalone intelligence offering and the foundational lineage for CHRONOS (personal and engineering intelligence) and ZIA (business-specialized intelligence). CITADEL is the enterprise computing environment for application integration. Cyber defense, operations and research are application domains, not the definition of the foundation. No production release, customers, or independently reproduced deployment performance are claimed.
+ORBIT11 is preserved as BCI's foundational AI research program. Its successful engineering principles inform [DEMETER](https://github.com/BeaconComputingInitiative/BCI-DEMETER), the distinct native intelligence engine. See the [research-transfer matrix](https://github.com/BeaconComputingInitiative/BCI-DEMETER/blob/main/docs/ORBIT11-TO-DEMETER.md). Direct source or weight inheritance is not established. CHRONOS is the intended human-facing interface; CITADEL is the intended enterprise integration platform. Earlier product plans remain historical records, not active commitments.
+
+See the [enterprise preservation record](docs/ENTERPRISE-PRESERVATION.md) for archive gates and outstanding evidence.
 
 ## Documentation
 
 - [Current architecture and historical implementation notes](docs/ARCHITECTURE.md)
-- [Roadmap](docs/ROADMAP.md) and [model card](docs/MODEL-CARD.md)
-- [Commercial direction](PITCH.md)
+- [Historical roadmap](docs/ROADMAP.md) and [model card](docs/MODEL-CARD.md)
+- [Historical commercial direction](PITCH.md)
 - [Developer log](DEVELOPERS_LOG.md) and [December 11 record](docs/devlogs/ORBIT11-DevLog-2026-12-11.md)
 - [Historical technical reference](TECHNICAL-OVERVIEW.md) and [benchmark portfolio](benchmarks/README.md)
 - [Governance](GOVERNANCE.md), [security](SECURITY.md), [integrity manifest](SHA256SUMS)
